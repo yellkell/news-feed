@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-05T10:37:41.345Z",
+  "updated": "2026-12-05T18:57:26.745Z",
   "feed": {
     "VR": [
       {
-        "title": "Newegg takes $75 off Gigabyte’s white X870E AORUS PRO ICE, but two of its four M.2 slots share bandwidth with your GPU",
-        "url": "https://mixed-news.com/en/gigabyte-x870e-aorus-pro-ice-am5-motherboard-newegg-deal/",
-        "summary": "Newegg has Gigabyte’s white X870E AORUS PRO ICE for $319.99, down $75 from the $394.99 comparison price on its listing.",
+        "title": "Newegg’s $15 coupon brings Redragon’s full-size K556 mechanical keyboard with eight spare switches under $45",
+        "url": "https://mixed-news.com/en/redragon-k556-full-size-mechanical-keyboard-newegg-coupon/",
+        "summary": "Redragon kept the number pad on its K556, a welcome detail if you spend the afternoon in spreadsheets and the evening playing games at the same desk.",
         "source": "mixed-news.com",
-        "date": "Sat, 05 Dec 2026 10:22:06 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/gigabyte-x870e-pro-ice-hero-6097560e5b-1.jpg"
+        "date": "Sat, 05 Dec 2026 11:22:06 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/redragon-k556-pro-illustrative-hero-82c35757d4-1.jpg"
       },
       {
         "title": "Computer History Museum Explores The Origins & Evolution Of XR",
@@ -27,12 +27,12 @@
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/vr-forever.jpg?resize=1800%2C1200&quality=89&ssl=1"
       },
       {
-        "title": "MSI’s 27-inch MAG 274QF X24 drops to $169.99 at Newegg, saving $50 on a 1440p monitor that hits 240Hz over DisplayPort",
-        "url": "https://mixed-news.com/en/msi-mag-274qf-x24-1440p-240hz-monitor-newegg-deal/",
-        "summary": "A 27-inch 1080p monitor can feel cramped when you put two windows side by side.",
+        "title": "Newegg takes $75 off Gigabyte’s white X870E AORUS PRO ICE, but two of its four M.2 slots share bandwidth with your GPU",
+        "url": "https://mixed-news.com/en/gigabyte-x870e-aorus-pro-ice-am5-motherboard-newegg-deal/",
+        "summary": "Newegg has Gigabyte’s white X870E AORUS PRO ICE for $319.99, down $75 from the $394.99 comparison price on its listing.",
         "source": "mixed-news.com",
-        "date": "Sat, 05 Dec 2026 09:22:01 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/msi-mag-274qf-x24-hero-2997e667d9-1.jpg"
+        "date": "Sat, 05 Dec 2026 10:22:06 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/gigabyte-x870e-pro-ice-hero-6097560e5b-1.jpg"
       },
       {
         "title": "Quest 3S vs Quest 3 vs Quest 2 Compared with Detailed Specs",
@@ -53,12 +53,12 @@
     ],
     "AI": [
       {
-        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-        "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now.",
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron.",
         "source": "theverge.com",
-        "date": "2026-12-04T13:45:03-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-05T10:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg"
       },
       {
-        "title": "DoorDash systems were hacked using ‘automated AI tools’",
-        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-        "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
+        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+        "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now.",
         "source": "theverge.com",
-        "date": "2026-12-04T08:57:34-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-04T13:45:03-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg"
       },
       {
-        "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-        "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-        "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In…",
+        "title": "DoorDash systems were hacked using ‘automated AI tools’",
+        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
         "source": "theverge.com",
-        "date": "2026-12-04T07:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-04T08:57:34-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "49ers could finish this season with the best red zone touchdown rate ever",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-could-finish-this-season-with-the-best-red-zone-touchdown-rate-ever",
-        "summary": "The 49ers have scored touchdowns on 81.8 percent of their red zone possessions, the highest rate on record.",
+        "title": "Harold Fannin clears concussion protocol, will play vs. Bengals",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/harold-fannin-clears-concussion-protocol-will-play-vs-bengals",
+        "summary": "Browns quarterback Shedeur Sanders will have one of Cleveland's best weapons when the team faces Cincinnati on Sunday.",
         "source": "nbcsports.com",
-        "date": "Sat, 05 Dec 2026 04:15:01 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/f6c324e/2147483647/strip/false/crop/4776x2687+0+319/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F46%2Fb1%2F780669224d19bc7adfd85ce1b301%2F2307005819.jpg"
+        "date": "Sat, 05 Dec 2026 13:22:42 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/6d11ad6/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F77%2F13%2F25d288944dc0a79391a21b19dbcb%2F2307191445.jpg"
       },
       {
-        "title": "NFL is on track for most starting quarterbacks through 13 weeks of a season",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-is-on-track-for-most-starting-quarterbacks-through-13-weeks-of-a-season",
-        "summary": "The NFL has a quarterback issue in 2026.",
+        "title": "Texans sign LB Chad Muma to active roster",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-sign-lb-chad-muma-to-active-roster",
+        "summary": "The Texans announced a handful of roster moves ahead of Sunday night's game against the Steelers.",
         "source": "nbcsports.com",
-        "date": "Fri, 04 Dec 2026 22:51:44 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/cfbebff/2147483647/strip/false/crop/3849x2165+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0a%2Fd0%2F4b8e8dac4acebb958acff8e3680d%2F2308330957.jpg"
+        "date": "Sat, 05 Dec 2026 13:21:29 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/ff7c570/2147483647/strip/false/crop/7263x4085+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F36%2F08%2Ffaa1003e447aa87989079aa364ab%2F2306125711.jpg"
       },
       {
-        "title": "Chip Kelly returns to Oregon, as the offensive coordinator",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chip-kelly-returns-to-oregon-as-the-offensive-coordinator",
-        "summary": "Fourteen years after he left to become the head coach of the Eagles, Chip Kelly is returning to Oregon.",
+        "title": "Bucs to activate WR Jalen McMillan for Week 13",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucs-to-activate-wr-jalen-mcmillan-for-week-13",
+        "summary": "The Buccaneers will get an offensive player back for Sunday’s game against the Chargers.",
         "source": "nbcsports.com",
-        "date": "Fri, 04 Dec 2026 21:08:22 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/fea9050/2147483647/strip/false/crop/6423x3613+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F36%2Ff9%2Fad275252410db8fd349611adf00b%2F2303185571.jpg"
+        "date": "Sat, 05 Dec 2026 13:14:17 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/af42de4/2147483647/strip/false/crop/5522x3106+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fbb%2F8c98210b4a1fb9ed33918988a572%2F2025-12-21t185714z-1825129959-mt1usatoday27864588-rtrmadp-3-nfl-tampa-bay-buccaneers-at-carolina-panthers.jpg"
       },
       {
-        "title": "Jim Mora sues Colorado State",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-mora-sues-colorado-state",
-        "summary": "Former Colorado State coach Jim Mora, fired this week for cause, has fired back.",
+        "title": "Report: Christian Watson clears concussion protocol, set to play vs. Saints",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-christian-watson-clears-concussion-protocol-set-to-play-vs-saints",
+        "summary": "The Packers will have one of their best players available for Sunday's game against the Saints.",
         "source": "nbcsports.com",
-        "date": "Fri, 04 Dec 2026 19:42:25 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/46bc6c2/2147483647/strip/false/crop/4200x2363+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa0%2Ff1bdb82e4d55af71d18d91d351f2%2F2293748372.jpg"
+        "date": "Sat, 05 Dec 2026 13:03:37 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/af9697e/2147483647/strip/false/crop/7376x4149+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fe9%2Fb2b275a145b0a2f730bce7e98230%2F2306928052.jpg"
       },
       {
-        "title": "Brock Purdy did not travel with team Friday, is questionable for personal reasons",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-did-not-travel-with-team-friday-is-questionable-for-personal-reasons",
-        "summary": "Purdy and his wife reportedly are expecting their second child.",
+        "title": "Patriots to activate Romeo Doubs for Sunday vs. Bills",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-to-activate-romeo-doubs-for-sunday-vs-bills",
+        "summary": "Tommy DeVito will have another weapon available on Sunday.",
         "source": "nbcsports.com",
-        "date": "Fri, 04 Dec 2026 19:10:12 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/013477e/2147483647/strip/false/crop/2298x1293+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fdd%2F289724564305bb98040f4c312a9c%2F2026-11-15t204201z-2033000648-mt1usatoday30360579-rtrmadp-3-nfl-san-francisco-49ers-at-dallas-cowboys.jpg"
+        "date": "Sat, 05 Dec 2026 12:54:32 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/6e7385a/2147483647/strip/false/crop/8640x4860+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F68%2Fd9%2F043f824f4f6e91bfabf4143b07e5%2F2299751588.jpg"
       },
       {
-        "title": "Matthew Stafford did not require imaging on his throwing arm Friday",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-did-not-require-imaging-on-his-throwing-arm-friday",
-        "summary": "The Rams received good news on quarterback Matthew Stafford's throwing arm on Friday.",
+        "title": "Justin Herbert clears concussion protocol, set to start vs. Bucs",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-clears-concussion-protocol-set-to-start-vs-bucs",
+        "summary": "The Chargers will have their starting quarterback for Sunday's game against the Buccaneers.",
         "source": "nbcsports.com",
-        "date": "Fri, 04 Dec 2026 18:11:00 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/81338d3/2147483647/strip/false/crop/8192x4608+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fff%2Feedf7f8c4d07bba47c9b63717b90%2F2308178852.jpg"
+        "date": "Sat, 05 Dec 2026 12:47:37 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/30d3d1e/2147483647/strip/false/crop/5242x2949+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F04%2F211547cb48f58c8e977fc7cd093c%2F2306577889.jpg"
       }
     ]
   }
