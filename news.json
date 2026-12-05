@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-04T19:31:31.087Z",
+  "updated": "2026-12-05T02:03:45.041Z",
   "feed": {
     "VR": [
+      {
+        "title": "AMD’s Ryzen 7 7700X3D and an ASUS ROG Strix board cost $348.99 with Newegg’s coupon, $80 less than buying them separately",
+        "url": "https://mixed-news.com/en/amd-ryzen-7-7700x3d-asus-rog-strix-b650-a-newegg-bundle/",
+        "summary": "Newegg charges $299 for AMD’s eight-core Ryzen 7 7700X3D after a coupon.",
+        "source": "mixed-news.com",
+        "date": "Sat, 05 Dec 2026 01:12:35 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ryzen-7700x3d-strix-b650a-hero-e466d19ad5.jpg"
+      },
       {
         "title": "Computer History Museum Explores The Origins & Evolution Of XR",
         "url": "https://www.uploadvr.com/computer-history-museum-explores-the-history-of-xr/",
@@ -9,14 +17,6 @@
         "source": "uploadvr.com",
         "date": "Fri, 04 Dec 2026 11:28:51 -0800",
         "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/CHM-XR-with-Logo.png"
-      },
-      {
-        "title": "ASUS’s TUF Gaming B650E-E WiFi is $60 off at Newegg, with PCIe 5.0 for both graphics and storage on Ryzen 7000 and 9000",
-        "url": "https://mixed-news.com/en/asus-tuf-b650e-e-wifi-am5-ryzen-motherboard-three-ssd-slots-newegg/",
-        "summary": "Three M.2 slots leave some breathing room in a gaming PC. You can start with the SSD you already own and add a second drive when your game library fills up. Newegg has the ASUS TUF…",
-        "source": "mixed-news.com",
-        "date": "Fri, 04 Dec 2026 17:57:08 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/asus-tuf-b650e-e-wifi-hero-64e5884a384d.png"
       },
       {
         "title": "VR Forever Steam Festival Offers Up Big Discounts on Top PC VR Games, Award Winners Here",
@@ -27,12 +27,12 @@
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/vr-forever.jpg?resize=1800%2C1200&quality=89&ssl=1"
       },
       {
-        "title": "Backbone’s Pro phone controller is $35 off at Amazon, and you can unplug it to play PC games over Bluetooth",
-        "url": "https://mixed-news.com/en/backbone-pro-35-off-amazon-wireless-pc-controller-40-hours-vs-neo/",
-        "summary": "Backbone just launched a $99.99 PlayStation-style controller, but there’s still a reason to look at the Pro if you divide your gaming time between a phone and a PC.",
+        "title": "Newegg’s $720 coupon cuts Samsung’s 8TB 9100 Pro SSD to $1,999.99, but XPG offers the same capacity for $400 less",
+        "url": "https://mixed-news.com/en/samsung-9100-pro-8tb-ssd-newegg-coupon-xpg-mars-980-blade/",
+        "summary": "Newegg’s listing for the Samsung 9100 Pro 8TB SSD shows $2,719.99, but the price changes in the cart.",
         "source": "mixed-news.com",
-        "date": "Fri, 04 Dec 2026 16:57:05 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/Rectangle_3236_2.jpg"
+        "date": "Sat, 05 Dec 2026 00:16:26 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/samsung-9100pro-8tb-hero-b98e38237c.jpg"
       },
       {
         "title": "Quest 3S vs Quest 3 vs Quest 2 Compared with Detailed Specs",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "Jordan Addison, Christian Darrisaw questionable to play for Vikings",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-addison-christian-darrisaw-questionable-to-play-for-vikings",
-        "summary": "Wide receiver Jordan Addison could make his return to the Vikings lineup on Sunday.",
+        "title": "Jim Mora sues Colorado State",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-mora-sues-colorado-state",
+        "summary": "Former Colorado State coach Jim Mora, fired this week for cause, has fired back.",
         "source": "nbcsports.com",
-        "date": "Fri, 04 Dec 2026 14:24:21 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/681c233/2147483647/strip/false/crop/4511x2537+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2F38%2F432ffa744272abd654eba61f4512%2F2303505615.jpg"
+        "date": "Fri, 04 Dec 2026 19:42:25 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/46bc6c2/2147483647/strip/false/crop/4200x2363+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F69%2Fa0%2Ff1bdb82e4d55af71d18d91d351f2%2F2293748372.jpg"
       },
       {
-        "title": "Michael Penix Jr. questionable for Sunday with back injury",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-jr-questionable-for-sunday-with-back-injury",
-        "summary": "Andy Dalton will start for Atlanta against Detroit if Penix cannot play. He's set to undergo an MRI on Friday afternoon.",
+        "title": "Brock Purdy did not travel with team Friday, is questionable for personal reasons",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-did-not-travel-with-team-friday-is-questionable-for-personal-reasons",
+        "summary": "Purdy and his wife reportedly are expecting their second child.",
         "source": "nbcsports.com",
-        "date": "Fri, 04 Dec 2026 13:58:29 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/c762f1e/2147483647/strip/false/crop/5997x3373+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F70%2Fdd%2F3c2d907641b89c9c77a1a72df11e%2F2307336838.jpg"
+        "date": "Fri, 04 Dec 2026 19:10:12 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/013477e/2147483647/strip/false/crop/2298x1293+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2Fdd%2F289724564305bb98040f4c312a9c%2F2026-11-15t204201z-2033000648-mt1usatoday30360579-rtrmadp-3-nfl-san-francisco-49ers-at-dallas-cowboys.jpg"
       },
       {
-        "title": "Browns list Denzel Boston, Harold Fannin as questionable to face Bengals",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-list-denzel-boston-harold-fannin-as-questionable-to-face-bengals",
-        "summary": "Browns wide receiver Denzel Boston did not play in last Sunday night's loss to the Raiders and his status for this Sunday is very much up in the air.",
+        "title": "Matthew Stafford did not require imaging on his throwing arm Friday",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-did-not-require-imaging-on-his-throwing-arm-friday",
+        "summary": "The Rams received good news on quarterback Matthew Stafford's throwing arm on Friday.",
         "source": "nbcsports.com",
-        "date": "Fri, 04 Dec 2026 13:39:00 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/f7743a9/2147483647/strip/false/crop/5248x2952+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2F02%2F4991b9ed43d7bb6ac681f5dbd4ed%2F2307191741.jpg"
+        "date": "Fri, 04 Dec 2026 18:11:00 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/81338d3/2147483647/strip/false/crop/8192x4608+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2Fff%2Feedf7f8c4d07bba47c9b63717b90%2F2308178852.jpg"
       },
       {
-        "title": "10-second runoff rule for replay review will eventually cause chaos",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/10-second-runoff-rule-for-replay-review-will-eventually-cause-chaos",
-        "summary": "There's a little-known quirk in the replay-review rules that will eventually cause chaos, if it's deployed during a playoff game.",
+        "title": "Myles Garrett week-to-week with a hamstring strain",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-week-to-week-with-hamstring-strain",
+        "summary": "Garrett was injured in Thursday night's loss to the Chiefs.",
         "source": "nbcsports.com",
-        "date": "Fri, 04 Dec 2026 13:29:43 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/14cc444/2147483647/strip/false/crop/3337x1877+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3b%2F80%2Ffec40cc044c2a06d7c9febc87112%2F2307585708.jpg"
+        "date": "Fri, 04 Dec 2026 17:56:52 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/84120af/2147483647/strip/false/crop/7702x4332+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa9%2F77%2Fdc2352f744ea81f24739280c456e%2F2026-12-03t231116z-406437461-mt1usatoday30504593-rtrmadp-3-nfl-kansas-city-chiefs-at-los-angeles-rams.jpg"
       },
       {
-        "title": "Dan Quinn: We'll decide Saturday if Brandon Aiyuk will play vs. Titans",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-well-decide-saturday-if-brandon-aiyuk-will-play-vs-titans",
-        "summary": "Will Brandon Aiyuk make his Commanders debut this weekend?",
+        "title": "Tom Arth says last week was \"the most challenging\" of his \"professional life\"",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tom-arth-says-last-week-was-the-most-challenging-of-his-professional-life",
+        "summary": "Caught recently between the Scylla narcissist and the chocolate chip Charybdis was Steelers quarterback coach Tom Arth.",
         "source": "nbcsports.com",
-        "date": "Fri, 04 Dec 2026 13:22:11 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/f754baf/2147483647/strip/false/crop/5399x3037+0+334/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2F26%2Ff162cb56471c9e24339c9823de49%2F2026-11-29t191317z-1100031446-mt1usatoday30486584-rtrmadp-3-nfl-washington-commanders-at-arizona-cardinals.jpg"
+        "date": "Fri, 04 Dec 2026 17:20:02 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/408a7b0/2147483647/strip/false/crop/7222x4062+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2F0c%2F32b436a644a2a65de57ca7a655cf%2F2026-06-09t181135z-1492116431-mt1usatoday29159061-rtrmadp-3-nfl-pittsburgh-steelers-minicamp.jpg"
       },
       {
-        "title": "Patriots rule out Christian Barmore, Carlton Davis",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-rule-out-christian-barmore-carlton-davis",
-        "summary": "Patriots head coach Mike Vrabel offered some injury updates in his final press conference ahead of Sunday's game against the Bills.",
+        "title": "James Cook returns to practice Friday, set to play Sunday",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-returns-to-practice-friday-set-to-play-sunday",
+        "summary": "Bills running back James Cook was out of practice with an illness on Thursday, but it won't be an issue for his availability against the Patriots on Sunday.",
         "source": "nbcsports.com",
-        "date": "Fri, 04 Dec 2026 13:21:52 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/a91be8b/2147483647/strip/false/crop/4920x2768+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2F19%2F4d040e9d4818abb5d9c99720a5d2%2F2304847422.jpg"
+        "date": "Fri, 04 Dec 2026 17:03:37 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/5858cbd/2147483647/strip/false/crop/3997x2248+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F36%2F7a9ac0aa42acba84e1550bd178b6%2F2307539226.jpg"
       }
     ]
   }
