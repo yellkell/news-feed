@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:43:27.138Z",
+  "updated": "2026-12-12T18:57:26.071Z",
   "feed": {
     "VR": [
       {
@@ -53,12 +53,12 @@
     ],
     "AI": [
       {
-        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-        "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
         "source": "theverge.com",
-        "date": "2026-12-11T18:13:05-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-12T12:24:57-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "VMware now requires “entitlement-verified logins” to access support articles",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg"
       },
       {
-        "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-        "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
+        "title": "AI fan films have none of their low-budget predecessors’ human charm",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters.",
         "source": "theverge.com",
-        "date": "2026-12-11T14:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-12T07:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&#038;strip=all&#038;crop=0,0,92.466247558594,94.906056078174"
       },
       {
         "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg"
       },
       {
-        "title": "The minimalist phones are starting to figure it out",
-        "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-        "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over.",
+        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+        "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
         "source": "theverge.com",
-        "date": "2026-12-11T10:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-11T18:13:05-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "Vikings TE Gavin Bartholomew has an MCL injury",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-has-an-mcl-injury",
-        "summary": "The Vikings have lost another backup tight end, for an undetermined period of time.",
+        "title": "Eagles to waive LB A.J. Epenesa",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-to-waive-lb-a-j-epenesa",
+        "summary": "The Eagles are parting ways with a veteran member of their defense.",
         "source": "nbcsports.com",
-        "date": "Fri, 11 Dec 2026 21:09:29 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/3efb924/2147483647/strip/false/crop/7318x4116+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F85%2Fba6b7d004b6d8b15134f25201922%2F2026-11-15t203226z-1374342801-mt1usatoday30359724-rtrmadp-3-nfl-minnesota-vikings-at-green-bay-packers.jpg"
+        "date": "Sat, 12 Dec 2026 13:02:35 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/250099d/2147483647/strip/false/crop/5083x2859+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2Fe6%2Faefc034d437b8d9831e264156384%2F2306002801.jpg"
       },
       {
-        "title": "Hakeem Jeffries highlights the hypocrisy of the Protect College Sports Act",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hakeem-jeffries-highlights-the-hypocrisy-of-the-protect-college-sports-act",
-        "summary": "The Protect College Sports Act is nearly dead.",
-        "source": "nbcsports.com",
-        "date": "Fri, 11 Dec 2026 20:00:56 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/8b1907f/2147483647/strip/false/crop/7738x4353+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F3f%2F1ab21b844dd9a9f64e405da118a8%2F2309377899.jpg"
+        "title": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
+        "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
+        "summary": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+        "source": "espn.com",
+        "date": "Sat, 12 Dec 2026 11:24:11 EST",
+        "image": ""
       },
       {
-        "title": "Sean Payton doesn't have much to say about J.K. Dobbins's recent comments",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-payton-doesnt-have-much-to-say-about-j-k-dobbinss-recent-comments",
-        "summary": "On Thursday, new Jaguars running back J.K.",
-        "source": "nbcsports.com",
-        "date": "Fri, 11 Dec 2026 19:43:30 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/36d7a51/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2F54%2F9593598247b9bc8bd95329d5e4b9%2F2302323841.jpg"
+        "title": "Oklahoma State's Mestemaker, projected QB1, declaring for NFL draft",
+        "url": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
+        "summary": "Oklahoma State quarterback Drew Mestemaker is declaring for the 2027 NFL draft, he told ESPN, and he will loom as the favorite to be the top QB taken.",
+        "source": "espn.com",
+        "date": "Sat, 12 Dec 2026 11:01:20 EST",
+        "image": ""
       },
       {
-        "title": "Chiefs haven't beaten the Bengals in Cincinnati since 1984",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-havent-beaten-the-bengals-in-cincinnati-since-1984",
-        "summary": "When the Chiefs visit the Bengals on Sunday, Kansas City will try to do something it hasn't done since September 9, 1984.",
+        "title": "J.K. Dobbins will be active for the Jaguars on Monday night",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-will-be-active-for-the-jaguars-on-monday-night",
+        "summary": "Veteran running back J.K.",
         "source": "nbcsports.com",
-        "date": "Fri, 11 Dec 2026 18:58:54 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/3f7300f/2147483647/strip/false/crop/2293x1290+0+87/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2Fa9%2F47c19cc048598d7ed90c347ec1a6%2F79179352.jpg"
+        "date": "Sat, 12 Dec 2026 10:57:40 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/285ccaf/2147483647/strip/false/crop/3600x2025+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F65%2Ff09751994330944596d68f6aaf9f%2F2304017311.jpg"
       },
       {
-        "title": "Cowboys LB coach Scott Symons will be Virginia Tech's defensive coordinator",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-lb-coach-scott-symons-leaving-to-become-virginia-techs-defensive-coordinator",
-        "summary": "The Cowboys haven't fired any coaches this season, but they are saying farewell to a couple of members of their coaching staff.",
-        "source": "nbcsports.com",
-        "date": "Fri, 11 Dec 2026 18:43:27 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/6f1212a/2147483647/strip/false/crop/8395x4722+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe4%2F3c%2F5840c421413d868c40586a85c875%2F2302577609.jpg"
+        "title": "Sources: Aiyuk's Commanders debut pushed back at least another week",
+        "url": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
+        "summary": "Wide receiver Brandon Aiyuk will not be called up from the Commanders' practice squad for Sunday's game against the Texans, sources told ESPN, delaying his debut with Washington by…",
+        "source": "espn.com",
+        "date": "Sat, 12 Dec 2026 11:01:20 EST",
+        "image": ""
       },
       {
-        "title": "Raiders list Brock Bowers as questionable, expect him to play",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-list-brock-bowers-as-questionable-expect-him-to-play",
-        "summary": "Raiders head coach Klint Kubiak said earlier this week that he expects tight end Brock Bowers to play against the Chargers on Sunday and nothing has changed on that front on…",
+        "title": "Commanders will not elevate Brandon Aiyuk for Sunday's game",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-will-not-elevate-brandon-aiyuk-for-sundays-game",
+        "summary": "Wide receiver Brandon Aiyuk's Commanders debut will not come on Sunday.",
         "source": "nbcsports.com",
-        "date": "Fri, 11 Dec 2026 18:01:53 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/1778d92/2147483647/strip/false/crop/3633x2044+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb1%2Ffc%2Fb8b7cf2a455c85d889e662504514%2F2306122018.jpg"
+        "date": "Sat, 12 Dec 2026 10:43:01 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/5b4243d/2147483647/strip/false/crop/5847x3289+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2Fe9%2F4e07347140c9aa5a88f09b9557c3%2F2307406959.jpg"
       }
     ]
   }
