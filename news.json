@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-12T18:57:26.071Z",
+  "updated": "2026-12-13T07:51:43.001Z",
   "feed": {
     "VR": [
+      {
+        "title": "Monster Hunter Wilds Ascendance has a free beta, with two hunts to try before it ends",
+        "url": "https://mixed-news.com/en/monster-hunter-wilds-ascendance-free-beta-end-time-hunts/",
+        "summary": "Monster Hunter Wilds Ascendance has a free open beta running now, with two hunts and new movement tools to try before it closes.",
+        "source": "mixed-news.com",
+        "date": "Sun, 13 Dec 2026 06:42:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/6c58535dced419c06568b75b2b13574965128510.jpg"
+      },
       {
         "title": "Dark Fantasy Action RPG Long Trip Coming To PC VR & Quest Early Next Year",
         "url": "https://www.uploadvr.com/dark-fantasy-action-rpg-long-trip-coming-to-pc-vr-quest-early-next-year/",
@@ -9,14 +17,6 @@
         "source": "uploadvr.com",
         "date": "Fri, 11 Dec 2026 15:47:49 -0800",
         "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/UVRSW-LongTrip.png"
-      },
-      {
-        "title": "Synth Riders takes Coldplay’s “Paradise” underwater in a new VR music pack",
-        "url": "https://mixed-news.com/en/synth-riders-coldplay-paradise-underwater-vr-music-pack/",
-        "summary": "Synth Riders has added ten Coldplay tracks, and one of them takes players under the sea.",
-        "source": "mixed-news.com",
-        "date": "Fri, 11 Dec 2026 18:46:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_404a40d94405dd78af92650281d8a32f19d0cfba.1920x1080.jpg"
       },
       {
         "title": "Meta’s Black Friday Discount Returns: Quest 3S & Smart Glasses on Sale for a Limited Time",
@@ -27,20 +27,20 @@
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/quest-3s-smart-glasses.png?resize=1920%2C1080&quality=80&ssl=1"
       },
       {
+        "title": "HyperX’s QuadCast 2 S streaming mic drops to $119, saving $81 on a USB setup that can record both sides of a conversation",
+        "url": "https://mixed-news.com/en/hyperx-quadcast-2-s-usb-mic-four-polar-patterns-amazon-81-off/",
+        "summary": "A headset mic follows you around, but it’s awkward if you want to interview someone sitting across your desk.",
+        "source": "mixed-news.com",
+        "date": "Sun, 13 Dec 2026 06:07:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/71yLcw8yj6L.jpg"
+      },
+      {
         "title": "BrushHammer Miniature Painter Launches For PC VR In February - Demo Available Now",
         "url": "https://www.uploadvr.com/brushhammer-miniature-painter-launches-for-pc-vr-in-february-demo-available-now/",
         "summary": "BrushHammer Miniature Painter heads to PC VR in February with a demo available now to try the game early.",
         "source": "uploadvr.com",
         "date": "Fri, 11 Dec 2026 15:47:46 -0800",
         "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/UVRSW-BrushHammer.png"
-      },
-      {
-        "title": "Logitech’s wireless G733 headset comes in under $80 with a $50 cut at Amazon, but your PC needs a free USB port",
-        "url": "https://mixed-news.com/en/logitech-g733-wireless-gaming-headset-amazon-50-off/",
-        "summary": "Logitech’s G733 is a wireless gaming headset with a detachable boom microphone, a suspension headband and RGB lighting.",
-        "source": "mixed-news.com",
-        "date": "Fri, 11 Dec 2026 18:16:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/design-large-1.jpg"
       },
       {
         "title": "The Best Meta Quest 3 & Quest 3S Accessories & Why You’ll Want Them",
@@ -53,12 +53,12 @@
     ],
     "AI": [
       {
-        "title": "OpenAI’s new water and power numbers are missing the big picture",
-        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
         "source": "theverge.com",
-        "date": "2026-12-12T12:24:57-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-12T14:13:02-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "VMware now requires “entitlement-verified logins” to access support articles",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg"
       },
       {
-        "title": "AI fan films have none of their low-budget predecessors’ human charm",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-        "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters.",
+        "title": "OpenAI’s new water and power numbers are missing the big picture",
+        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
         "source": "theverge.com",
-        "date": "2026-12-12T07:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&#038;strip=all&#038;crop=0,0,92.466247558594,94.906056078174"
+        "date": "2026-12-12T12:24:57-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg"
       },
       {
-        "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-        "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+        "title": "AI fan films have none of their low-budget predecessors’ human charm",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters.",
         "source": "theverge.com",
-        "date": "2026-12-11T18:13:05-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-12T07:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&#038;strip=all&#038;crop=0,0,92.466247558594,94.906056078174"
       },
       {
         "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "Eagles to waive LB A.J. Epenesa",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-to-waive-lb-a-j-epenesa",
-        "summary": "The Eagles are parting ways with a veteran member of their defense.",
-        "source": "nbcsports.com",
-        "date": "Sat, 12 Dec 2026 13:02:35 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/250099d/2147483647/strip/false/crop/5083x2859+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2Fe6%2Faefc034d437b8d9831e264156384%2F2306002801.jpg"
+        "title": "Inactives watch: Monitor Jahmyr Gibbs; Parker Washington ruled out",
+        "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50742461/fantasy-football-injuries-nfl-week-14-inactive-active",
+        "summary": "Updated inactives and analysis based on the latest reports and official announcements leading up to kickoff.",
+        "source": "espn.com",
+        "date": "Sat, 12 Dec 2026 21:20:29 EST",
+        "image": ""
       },
       {
-        "title": "Chiefs WR Rice on bankruptcy: Can't afford to pay off lawsuits",
-        "url": "https://www.espn.com/nfl/story/_/id/50754040/chiefs-rashee-rice-explains-bankruptcy-filing-hearing",
-        "summary": "Chiefs wide receiver Rashee Rice spoke in a hearing about his filing for bankruptcy. He claimed in November that he had more than $3.45 million in debts.",
+        "title": "First two parts of Quarterback of the Future are up",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/first-two-parts-of-quarterback-of-the-future-are-up",
+        "summary": "For the 25th anniversary of the launch of PFT, I started posting a rewritten-for-the-hell-of-it version of Quarterback of the Future, my crappy football/sci-fi story that…",
+        "source": "nbcsports.com",
+        "date": "Sat, 12 Dec 2026 21:13:28 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/74b165d/2147483647/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2F84%2F0cf0c4114a35a301548542828ca8%2Fqotf-1920x1080-1012.JPG"
+      },
+      {
+        "title": "Last-minute pickups for Week 14: Mendoza, Allen among top options",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50732231/fantasy-football-streamers-last-minute-pickups-week-14",
+        "summary": "Matt Bowen provides potential streamers or late fill-ins for the final week of the fantasy regular season.",
         "source": "espn.com",
-        "date": "Sat, 12 Dec 2026 11:24:11 EST",
+        "date": "Sat, 12 Dec 2026 21:20:29 EST",
         "image": ""
+      },
+      {
+        "title": "Jeremiah Smith wins the 2026 Heisman Trophy",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-wins-the-2026-heisman-trophy",
+        "summary": "If he returns in 2027, Smith could match Archie Griffin as the only two-time winners.",
+        "source": "nbcsports.com",
+        "date": "Sat, 12 Dec 2026 20:40:00 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/a8d0dbe/2147483647/strip/false/crop/4987x2805+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd2%2F59%2F56d9a3bc4dc0aa6a013e5f274921%2F2309576237.jpg"
+      },
+      {
+        "title": "Spencer Rattler is on the brink of being the fourth QB since 1950 to start 1-15",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-is-one-the-brink-of-being-the-fourth-qb-since-1950-to-start-1-15",
+        "summary": "After the 2021 draft came and went, quarterback Spencer Rattler was the betting favorite to be the first overall pick in the 2022 draft.",
+        "source": "nbcsports.com",
+        "date": "Sat, 12 Dec 2026 20:00:46 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/0889b9a/2147483647/strip/false/crop/7665x4312+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3c%2Ff4%2Fa256511449fca5e68e2d34073eb3%2F2308752081.jpg"
       },
       {
         "title": "Oklahoma State's Mestemaker, projected QB1, declaring for NFL draft",
         "url": "https://www.espn.com/nfl/story/_/id/50759288/oklahoma-state-mestemaker-projected-qb1-entering-nfl-draft",
         "summary": "Oklahoma State quarterback Drew Mestemaker is declaring for the 2027 NFL draft, he told ESPN, and he will loom as the favorite to be the top QB taken.",
         "source": "espn.com",
-        "date": "Sat, 12 Dec 2026 11:01:20 EST",
+        "date": "Sat, 12 Dec 2026 18:19:04 EST",
         "image": ""
-      },
-      {
-        "title": "J.K. Dobbins will be active for the Jaguars on Monday night",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-will-be-active-for-the-jaguars-on-monday-night",
-        "summary": "Veteran running back J.K.",
-        "source": "nbcsports.com",
-        "date": "Sat, 12 Dec 2026 10:57:40 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/285ccaf/2147483647/strip/false/crop/3600x2025+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F65%2Ff09751994330944596d68f6aaf9f%2F2304017311.jpg"
-      },
-      {
-        "title": "Sources: Aiyuk's Commanders debut pushed back at least another week",
-        "url": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
-        "summary": "Wide receiver Brandon Aiyuk will not be called up from the Commanders' practice squad for Sunday's game against the Texans, sources told ESPN, delaying his debut with Washington by…",
-        "source": "espn.com",
-        "date": "Sat, 12 Dec 2026 11:01:20 EST",
-        "image": ""
-      },
-      {
-        "title": "Commanders will not elevate Brandon Aiyuk for Sunday's game",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-will-not-elevate-brandon-aiyuk-for-sundays-game",
-        "summary": "Wide receiver Brandon Aiyuk's Commanders debut will not come on Sunday.",
-        "source": "nbcsports.com",
-        "date": "Sat, 12 Dec 2026 10:43:01 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/5b4243d/2147483647/strip/false/crop/5847x3289+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2Fe9%2F4e07347140c9aa5a88f09b9557c3%2F2307406959.jpg"
       }
     ]
   }
