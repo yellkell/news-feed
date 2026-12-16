@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-16T14:52:23.046Z",
+  "updated": "2026-12-16T22:27:08.355Z",
   "feed": {
     "VR": [
+      {
+        "title": "Amazon knocks $98 off the Asus ROG Azoth X, a wireless gaming keyboard with an OLED screen and swappable switches",
+        "url": "https://mixed-news.com/en/asus-rog-azoth-x-wireless-gaming-keyboard-oled-snow-v2-amazon/",
+        "summary": "If you keep bumping your mouse into the edge of your keyboard, the Asus ROG Azoth X is down to $171.99 at Amazon.",
+        "source": "mixed-news.com",
+        "date": "Wed, 16 Dec 2026 21:49:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/81AI6AcW3IL.jpg"
+      },
+      {
+        "title": "The Success of VR Glasses Depends on What Meta Learned from Quest Pro’s Failure",
+        "url": "https://roadtovr.com/the-success-of-vr-glasses-depends-on-what-meta-learned-from-quest-pros-failure/",
+        "summary": "Meta’s upcoming VR Glasses look like they could be a step in the right direction to grow the XR market by attracting a new kind of user.",
+        "source": "roadtovr.com",
+        "date": "Wed, 16 Dec 2026 16:37:42 +0000",
+        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/07/meta-quest-pro-33-edited.jpg?resize=1620%2C1080&quality=89&ssl=1"
+      },
       {
         "title": "UploadVR's 2026 Best Of VR Gaming Award Nominees",
         "url": "https://www.uploadvr.com/uploadvrs-2026-best-of-vr-gaming-award-nominees/",
@@ -11,12 +27,12 @@
         "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/uvr-bestof2026-1.png"
       },
       {
-        "title": "Loony Laps puts 29 tiny race tracks on your real table with a Quest headset",
-        "url": "https://mixed-news.com/en/loony-laps-meta-quest-mixed-reality-miniature-racing/",
-        "summary": "Loony Laps is bringing miniature racing to Meta Quest, with tracks that can appear on a real table in mixed reality.",
+        "title": "Cast n Chill comes to PS5 on December 21, and your dog will bark when a big fish swims by",
+        "url": "https://mixed-news.com/en/cast-n-chill-ps5-december-21-local-co-op-idle-fishing/",
+        "summary": "You can set out for a quiet afternoon of fishing in Cast n Chill and leave the controller on the coffee table.",
         "source": "mixed-news.com",
-        "date": "Tue, 15 Dec 2026 20:00:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/9985267951599483_screenshots_0.webp"
+        "date": "Wed, 16 Dec 2026 21:00:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_4b30a8cd1d2ff31bc61c3961cd4a146f8e410034.1920x1080.jpg"
       },
       {
         "title": "‘The Endless Museum’ Brings Wikipedia to Life in VR Next Year",
@@ -27,38 +43,22 @@
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/endless-museum.jpg?resize=1600%2C900&quality=89&ssl=1"
       },
       {
-        "title": "Palworld’s free update turns tower bosses into allies and makes bases easier to manage",
-        "url": "https://mixed-news.com/en/palworld-side-by-side-update-tower-boss-allies-base-production-queue/",
-        "summary": "Palworld’s free Side by Side update lets you recruit tower bosses you previously fought, but there is a little more to it than walking up and asking them to join.",
-        "source": "mixed-news.com",
-        "date": "Tue, 15 Dec 2026 18:40:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/7d3735de88dd9d1285e6e9dcb0d10b8432606036.png"
-      },
-      {
         "title": "Video Exclusive - FlatOut 4: Total Insanity VR Developers On Bringing The Game To PlayStation VR2",
         "url": "https://www.uploadvr.com/video-exclusive-flatout-4-total-insanity-vr-developers-on-bringing-the-game-to-playstation-vr2-today/",
         "summary": "We've got an exclusive video from the creators of FlatOut 4: Total Insanity VR ahead of the game's release on PlayStation VR2.",
         "source": "uploadvr.com",
         "date": "Tue, 15 Dec 2026 00:30:00 -0800",
         "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/uvr-flatout4DevDirect.png"
-      },
-      {
-        "title": "Quest 3S or Quest 3, Which to Buy? Our No-nonsense Recommendation",
-        "url": "https://roadtovr.com/quest-3s-vs-quest-3-compare-how-to-decide-which-to-buy/",
-        "summary": "So you’re interested in buying one of Meta’s standalone VR headsets.",
-        "source": "roadtovr.com",
-        "date": "Mon, 14 Dec 2026 15:30:00 +0000",
-        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2024/10/quest-3s-vs-quest-3.png?resize=1920%2C1080&quality=80&ssl=1"
       }
     ],
     "AI": [
       {
-        "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-        "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly…",
+        "title": "You can talk to Muse on Meta’s AI smart glasses now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
         "source": "theverge.com",
-        "date": "2026-12-16T08:13:06-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-16T13:30:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
       },
       {
-        "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-        "summary": "I'm usually averse to talking to technology when a reasonable alternative exists.",
+        "title": "Google scraps plan to force schools to allow AI summaries to use search",
+        "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+        "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
         "source": "theverge.com",
-        "date": "2026-12-16T08:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-16T13:20:59-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "VMware now requires “entitlement-verified logins” to access support articles",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg"
       },
       {
-        "title": "AI shopping is glitchy, messy, and maybe great for business",
-        "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-        "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee.",
+        "title": "OpenAI thinks AI agents need to get simpler",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+        "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of…",
         "source": "theverge.com",
-        "date": "2026-12-16T07:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-16T11:33:19-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "Joe Judge is expected to reunite with Lane Kiffin at LSU",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-judge-is-expected-to-reunite-with-lane-kiffin-at-lsu",
-        "summary": "A pair of failed former NFL head coaches will be partnering up to produce better results at LSU.",
+        "title": "Falcons center Corey Levin says NFL admitted false start calls on him were wrong",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-center-corey-levin-says-nfl-admitted-false-start-calls-on-him-were-wrong",
+        "summary": "Falcons center Corey Levin was flagged for three false starts in Sunday's loss to the Browns.",
         "source": "nbcsports.com",
-        "date": "Wed, 16 Dec 2026 09:26:11 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/7a38cb9/2147483647/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fhdliveextra-a.akamaihd.net%2FHD%2Fimage_sports%2FNBCU_Sports_Group_-_nbcsports%2F833%2F999%2Fnbc_pft_christian_barmore_261216.jpg"
+        "date": "Wed, 16 Dec 2026 17:15:03 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/6fbbb15/2147483647/strip/false/crop/7534x4238+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff5%2F3c%2F7fa63ca74df28a44b2922603768f%2F2309403584.jpg"
       },
       {
-        "title": "Caleb Williams: I've got to get back to playing point guard",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-ive-got-to-get-back-to-playing-point-guard",
-        "summary": "One of the top highlights of last Sunday's Bears win was a 58-yard touchdown by wide receiver Luther Burden, but quarterback Caleb Williams wasn't happy with his performance on the…",
+        "title": "Davante Adams will not return to practice for Week 15",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/davante-adams-will-not-return-to-practice-for-week-15",
+        "summary": "The Rams will not get one of their top receivers back for Sunday's game against the Cowboys.",
         "source": "nbcsports.com",
-        "date": "Wed, 16 Dec 2026 09:03:39 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/1e884e7/2147483647/strip/false/crop/3422x1925+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd5%2F21%2F64df8f8c48f7a514f930766a0c27%2F2309952612.jpg"
+        "date": "Wed, 16 Dec 2026 17:08:55 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/3ab29a9/2147483647/strip/false/crop/4498x2530+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F15%2Fe8167f124b0d814c0c69edec5ab0%2F2304637524.jpg"
       },
       {
-        "title": "Tyler Shough: Shoulder is progressing well, still want to get back this season",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-shoulder-is-progressing-well-still-want-to-get-back-this-season",
-        "summary": "Saints quarterback Tyler Shough knows that the team's playoff hopes have been extinguished, but that isn't changing his view about returning to action before the season is over.",
+        "title": "Chargers list Derwin James as questionable to be activated Thursday night",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-list-derwin-james-as-questionable-to-be-activated-thursday-night",
+        "summary": "The Chargers will take a little more time before deciding if safety Derwin James will play against the 49ers on Thursday night.",
         "source": "nbcsports.com",
-        "date": "Wed, 16 Dec 2026 08:24:23 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9ea6989/2147483647/strip/false/crop/5077x2856+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Fc5%2F91902d3d48b0bd91243b78272709%2F2307753412.jpg"
+        "date": "Wed, 16 Dec 2026 17:03:21 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/6b101d8/2147483647/strip/false/crop/4761x2678+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F52%2Ff9%2F0983c65f4210939fed82a9fc2892%2F2308771360.jpg"
       },
       {
-        "title": "Mike McCarthy: No negatives to DK Metcalf's sideline exchange with Mason Rudolph",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-no-negatives-to-dk-metcalfs-sideline-exchange-with-mason-rudolph",
-        "summary": "Monday night's broadcast caught Steelers wide receiver DK Metcalf giving quarterback Mason Rudolph a piece of his mind after Rudolph threw an interception in the fourth quarter,…",
+        "title": "Mike Evans questionable, Deommodore Lenoir ruled out for Thursday night",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-questionable-deommodore-lenoir-ruled-out-for-thursday-night",
+        "summary": "The 49ers have released their final injury report for Thursday night's game against the Chargers.",
         "source": "nbcsports.com",
-        "date": "Wed, 16 Dec 2026 07:16:00 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/3a5d128/2147483647/strip/false/crop/5558x3126+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F8e%2F37b7b26d4dc8882468d689517864%2F2310015395.jpg"
+        "date": "Wed, 16 Dec 2026 16:55:07 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/ef5aabf/2147483647/strip/false/crop/3648x2052+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F58%2Fe0%2F163706734fb5be97b5e27682b3df%2F2309063403.jpg"
       },
       {
-        "title": "Bucky Irving says he's \"closing a chapter\" in apparent retirement announcement",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-says-hes-closing-a-chapter-in-apparent-retirement-announcement",
-        "summary": "\"At 24, I’m closing a chapter that meant everything to me,\" Irving wrote.",
+        "title": "Chiefs sign K Justin Tucker to 53-man roster",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-sign-k-justin-tucker-to-53-man-roster",
+        "summary": "Justin Tucker will continue to kick for the Chiefs, but the team isn't moving on from Harrison Butker.",
         "source": "nbcsports.com",
-        "date": "Wed, 16 Dec 2026 06:59:22 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/2b19212/2147483647/strip/false/crop/4800x2700+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdc%2Fc5%2Fc9b84f264321b0df48ee3ef81780%2F2308400145.jpg"
+        "date": "Wed, 16 Dec 2026 16:53:36 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/05e1fb1/2147483647/strip/false/crop/4531x2549+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F91%2F60%2F4995d8fc423f9eee3b2f94f9cc02%2F2309463154.jpg"
       },
       {
-        "title": "Vikings optimistic that Myles Price, NFL's top return man, will play against the Lions",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-optimistic-that-myles-price-nfls-top-return-man-will-play-against-the-lions",
-        "summary": "In a season when the Vikings haven't made many big plays on offense, they have the best special teams playmaker in the NFL in Myles Price.",
+        "title": "Bills-Packers averaged 23.9 million on Sunday night",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-packers-averaged-23-9-million-on-sunday-night",
+        "summary": "Sunday night's showdown between the Bills and the Packers produced a solid showing on Sunday Night Football.",
         "source": "nbcsports.com",
-        "date": "Wed, 16 Dec 2026 06:50:04 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/af77a4f/2147483647/strip/false/crop/6048x3402+0+315/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2Fd7%2F7fdec83b4ca2b24b38e3217c7ec2%2F2307339269.jpg"
+        "date": "Wed, 16 Dec 2026 16:49:06 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/63ad4d7/2147483647/strip/false/crop/6715x3777+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc6%2Fd5%2F60027be244be9a4d418086d24000%2F2310198335.jpg"
       }
     ]
   }
