@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T03:41:35.397Z",
+  "updated": "2026-12-16T14:52:23.046Z",
   "feed": {
     "VR": [
       {
         "title": "UploadVR's 2026 Best Of VR Gaming Award Nominees",
         "url": "https://www.uploadvr.com/uploadvrs-2026-best-of-vr-gaming-award-nominees/",
-        "summary": "This year, we've revamped our Best of VR Gaming Awards with",
+        "summary": "This year, we have revamped the gaming categories for our annual end of year awards, nominating titles by genre and accolade rather than platform and features.",
         "source": "uploadvr.com",
         "date": "Tue, 15 Dec 2026 14:11:37 -0800",
         "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/uvr-bestof2026-1.png"
@@ -53,12 +53,12 @@
     ],
     "AI": [
       {
-        "title": "Gemini’s computer use is now free on Mac",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-        "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+        "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+        "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly…",
         "source": "theverge.com",
-        "date": "2026-12-15T16:45:14-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-16T08:13:06-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
       },
       {
-        "title": "The New York Times reaches AI licensing deal with Google",
-        "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-        "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday.",
+        "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+        "summary": "I'm usually averse to talking to technology when a reasonable alternative exists.",
         "source": "theverge.com",
-        "date": "2026-12-15T16:09:49-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-16T08:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "VMware now requires “entitlement-verified logins” to access support articles",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg"
       },
       {
-        "title": "AI is getting smarter — and better at hiding what it’s up to",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-        "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions.",
+        "title": "AI shopping is glitchy, messy, and maybe great for business",
+        "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+        "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee.",
         "source": "theverge.com",
-        "date": "2026-12-15T14:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-16T07:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "Bucky Irving seems to indicate he's done with football",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-seems-to-indicate-hes-done-with-football",
-        "summary": "Latest addition to Instagram story reads like a farewell to the game.",
+        "title": "Joe Judge is expected to reunite with Lane Kiffin at LSU",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-judge-is-expected-to-reunite-with-lane-kiffin-at-lsu",
+        "summary": "A pair of failed former NFL head coaches will be partnering up to produce better results at LSU.",
         "source": "nbcsports.com",
-        "date": "Tue, 15 Dec 2026 22:11:03 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/ce2d34b/2147483647/strip/false/crop/2495x1403+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffe%2F7c%2F29877b5542db9b09cf1202c86721%2F2026-12-13t195716z-1805125920-mt1usatoday30582656-rtrmadp-3-nfl-tampa-bay-buccaneers-at-baltimore-ravens.jpg"
+        "date": "Wed, 16 Dec 2026 09:26:11 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/7a38cb9/2147483647/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fhdliveextra-a.akamaihd.net%2FHD%2Fimage_sports%2FNBCU_Sports_Group_-_nbcsports%2F833%2F999%2Fnbc_pft_christian_barmore_261216.jpg"
       },
       {
-        "title": "Bills deliberately threaded needle to get first and goal without scoring a touchdown",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-deliberately-threaded-needle-to-get-first-and-goal-without-scoring-a-touchdown",
-        "summary": "Sunday night's come-from-behind win by the Bills over the Packers in Green Bay included a key, late-game play that allowed the Bills to convert a first down on third and eight from…",
+        "title": "Caleb Williams: I've got to get back to playing point guard",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-ive-got-to-get-back-to-playing-point-guard",
+        "summary": "One of the top highlights of last Sunday's Bears win was a 58-yard touchdown by wide receiver Luther Burden, but quarterback Caleb Williams wasn't happy with his performance on the…",
         "source": "nbcsports.com",
-        "date": "Tue, 15 Dec 2026 21:54:27 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9cb94db/2147483647/strip/false/crop/4892x2752+0+255/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fae%2F8b%2Ff50fdca4461eb0a31fed281bffe9%2F2309232592.jpg"
+        "date": "Wed, 16 Dec 2026 09:03:39 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/1e884e7/2147483647/strip/false/crop/3422x1925+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd5%2F21%2F64df8f8c48f7a514f930766a0c27%2F2309952612.jpg"
       },
       {
-        "title": "Late Week 14 window on Fox averages 26.478 million viewers",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/late-week-14-window-on-fox-averages-26-478-million-viewers",
-        "summary": "Fox's monopoly on big games in Week 14 didn't deliver as expected in the early window.",
+        "title": "Tyler Shough: Shoulder is progressing well, still want to get back this season",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-shoulder-is-progressing-well-still-want-to-get-back-this-season",
+        "summary": "Saints quarterback Tyler Shough knows that the team's playoff hopes have been extinguished, but that isn't changing his view about returning to action before the season is over.",
         "source": "nbcsports.com",
-        "date": "Tue, 15 Dec 2026 21:18:03 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/623dba7/2147483647/strip/false/crop/6914x3889+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2Fee%2F7b708d1d447aa59356d1fed559d4%2F2309293171.jpg"
+        "date": "Wed, 16 Dec 2026 08:24:23 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9ea6989/2147483647/strip/false/crop/5077x2856+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Fc5%2F91902d3d48b0bd91243b78272709%2F2307753412.jpg"
       },
       {
-        "title": "Protect College Sports Act passes the House, heads to reconciliation process",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/protect-college-sports-act-passes-the-house-heads-to-reconciliation-process",
-        "summary": "Last month, the people voted for comprehensive change in Congress.",
+        "title": "Mike McCarthy: No negatives to DK Metcalf's sideline exchange with Mason Rudolph",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-no-negatives-to-dk-metcalfs-sideline-exchange-with-mason-rudolph",
+        "summary": "Monday night's broadcast caught Steelers wide receiver DK Metcalf giving quarterback Mason Rudolph a piece of his mind after Rudolph threw an interception in the fourth quarter,…",
         "source": "nbcsports.com",
-        "date": "Tue, 15 Dec 2026 21:04:13 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/e672f6e/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F10%2F8c%2F8a7698454d868983fee149c82839%2F2308137898.jpg"
+        "date": "Wed, 16 Dec 2026 07:16:00 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/3a5d128/2147483647/strip/false/crop/5558x3126+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F8e%2F37b7b26d4dc8882468d689517864%2F2310015395.jpg"
       },
       {
-        "title": "Deion Sanders fires back at critics after Shedeur's 2026 success",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deion-sanders-fires-back-at-critics-after-shedeurs-2026-success",
-        "summary": "In the two games since Browns quarterback Deshaun Watson suffered a season-ending ACL tear, quarterback Shedeur Sanders has been stellar.",
+        "title": "Bucky Irving says he's \"closing a chapter\" in apparent retirement announcement",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-says-hes-closing-a-chapter-in-apparent-retirement-announcement",
+        "summary": "\"At 24, I’m closing a chapter that meant everything to me,\" Irving wrote.",
         "source": "nbcsports.com",
-        "date": "Tue, 15 Dec 2026 20:30:34 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/c1ab12f/2147483647/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fhdliveextra-a.akamaihd.net%2FHD%2Fimage_sports%2FNBCU_Sports_Group_-_nbcsports%2F607%2F423%2Fnbc_pft_brownsfalcs_261214.jpg"
+        "date": "Wed, 16 Dec 2026 06:59:22 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/2b19212/2147483647/strip/false/crop/4800x2700+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdc%2Fc5%2Fc9b84f264321b0df48ee3ef81780%2F2308400145.jpg"
       },
       {
-        "title": "Protect College Sports Act regains a pulse, but there's still a long way to go",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/protect-college-sports-act-regains-a-pulse-but-theres-still-a-long-way-to-go",
-        "summary": "The so-called Protect College Sports Act, which was dead last week, has shown signs of life.",
+        "title": "Vikings optimistic that Myles Price, NFL's top return man, will play against the Lions",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-optimistic-that-myles-price-nfls-top-return-man-will-play-against-the-lions",
+        "summary": "In a season when the Vikings haven't made many big plays on offense, they have the best special teams playmaker in the NFL in Myles Price.",
         "source": "nbcsports.com",
-        "date": "Tue, 15 Dec 2026 20:10:29 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/d0af6fd/2147483647/strip/false/crop/5465x3074+571+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F88%2Fdc%2F597fcbe9419797c7a681049f4813%2F2307321257.jpg"
+        "date": "Wed, 16 Dec 2026 06:50:04 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/af77a4f/2147483647/strip/false/crop/6048x3402+0+315/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2Fd7%2F7fdec83b4ca2b24b38e3217c7ec2%2F2307339269.jpg"
       }
     ]
   }
