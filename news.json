@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-17T15:30:57.336Z",
+  "updated": "2026-12-17T19:57:41.107Z",
   "feed": {
     "VR": [
+      {
+        "title": "Outlanders VR Impressions: Cute, Cozy, And Surprisingly Tricky",
+        "url": "https://www.uploadvr.com/outlanders-vr-impressions-cute-cozy-and-surprisingly-tricky/",
+        "summary": "Outlanders VR's soothing, cozy atmosphere belies a surprisingly challenging town-builder.",
+        "source": "uploadvr.com",
+        "date": "Thu, 17 Dec 2026 11:22:08 -0800",
+        "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/Outlanders-VR-Key-Art.jpg"
+      },
       {
         "title": "Apple Reportedly Scales Back Vision Pro Sales as Store Availability Vanishes",
         "url": "https://roadtovr.com/apple-vision-pro-scaled-back-store-availablity-discontinued/",
@@ -19,12 +27,12 @@
         "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_df5b8a1e487da3d079f67572feb4a4b93ebe7d41.1920x1080.jpg"
       },
       {
-        "title": "Everything Announced At The UploadVR Showcase - Winter 2026",
-        "url": "https://www.uploadvr.com/everything-announced-at-the-uploadvr-showcase-winter-2026/",
-        "summary": "Read up on our comprehensive list of Everything Announced at The UploadVR Showcase - Winter 2026.",
+        "title": "FlatOut 4: Total Insanity VR Review - Pure Spectacle On PlayStation VR2",
+        "url": "https://www.uploadvr.com/flatout-4-total-insanity-vr-review-pure-spectacle-on-playstation-vr2/",
+        "summary": "There was a moment during our playthrough of FlatOut 4: Total Insanity VR's campaign that could have only happened on PlayStation VR2.",
         "source": "uploadvr.com",
-        "date": "Wed, 16 Dec 2026 15:39:00 -0800",
-        "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/basic-uvr-logo--3840-x-2160-px-.png"
+        "date": "Thu, 17 Dec 2026 08:48:33 -0800",
+        "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/FlatOut-4_-Total-Insanity-VR_20261216132740-4.jpg"
       },
       {
         "title": "Corsair’s 1,000W RM1000e power supply is $50 off at Amazon and comes with a 600W cable for your next GPU upgrade",
@@ -33,14 +41,6 @@
         "source": "mixed-news.com",
         "date": "Thu, 17 Dec 2026 09:15:00 +0000",
         "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/81U5Sx4XYsL.jpg"
-      },
-      {
-        "title": "EXD - Extra Dimensional Launches On PlayStation VR2 Later This Month",
-        "url": "https://www.uploadvr.com/exd-extra-dimensional-launches-on-playstation-vr2-later-this-month/",
-        "summary": "Dark fantasy action-adventure EXD - Extra Dimensional launches for PlayStation VR2 on December 29.",
-        "source": "uploadvr.com",
-        "date": "Wed, 16 Dec 2026 14:55:41 -0800",
-        "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/exd-1.jpg"
       },
       {
         "title": "The Success of VR Glasses Depends on What Meta Learned from Quest Pro’s Failure",
@@ -53,12 +53,12 @@
     ],
     "AI": [
       {
-        "title": "You can talk to Muse on Meta’s AI smart glasses now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-        "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
+        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+        "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an…",
         "source": "theverge.com",
-        "date": "2026-12-16T13:30:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-17T13:53:08-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
       },
       {
-        "title": "Google scraps plan to force schools to allow AI summaries to use search",
-        "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-        "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
+        "title": "You can use Claude to dictate text in other apps and websites now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+        "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over…",
         "source": "theverge.com",
-        "date": "2026-12-16T13:20:59-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-17T13:12:25-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "VMware now requires “entitlement-verified logins” to access support articles",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg"
       },
       {
-        "title": "OpenAI thinks AI agents need to get simpler",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-        "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of…",
+        "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+        "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+        "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal.",
         "source": "theverge.com",
-        "date": "2026-12-16T11:33:19-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-17T10:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "49ers have outgained opponents in all 13 games, tying the NFL's single-season streak",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-have-outgained-opponents-in-all-13-games-tying-the-nfls-single-season-streak",
-        "summary": "On Thursday night, the 12-1 49ers will visit the 2-11 Chargers.",
+        "title": "D'Andre Swift has no injury designation, set to play Saturday vs. Bills",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dandre-swift-has-no-injury-designation-set-to-play-saturday-vs-bills",
+        "summary": "The Bears will officially have D'Andre Swift when they play the Bills on Saturday night.",
         "source": "nbcsports.com",
-        "date": "Thu, 17 Dec 2026 10:20:31 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/20135f6/2147483647/strip/false/crop/5047x2839+0+485/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F49%2F6f%2Fc97e03124c2aaec0767c5978d9a8%2F2310114425.jpg"
+        "date": "Thu, 17 Dec 2026 14:34:44 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/c441263/2147483647/strip/false/crop/7464x4199+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Fe8%2Fd73503dc4e8fb150455c660d98ba%2F2307311064.jpg"
       },
       {
-        "title": "Amon-Ra St. Brown is the first player to catch 90+ passes in each of his first six seasons",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-is-the-first-player-to-catch-90-passes-in-each-of-his-first-six-seasons",
-        "summary": "Lions wide receiver Amon-Ra St.",
+        "title": "Giants C Bryan Hudson out for season with ankle injury",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-c-bryan-hudson-out-for-season-with-ankle-injury",
+        "summary": "The Giants will be without a key piece of their offensive line for the rest of the year.",
         "source": "nbcsports.com",
-        "date": "Thu, 17 Dec 2026 10:13:00 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/0e73a42/2147483647/strip/false/crop/5707x3210+0+298/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F16%2Ff5%2Fbb781f544b158802965f551cb4cf%2F2309232737.jpg"
+        "date": "Thu, 17 Dec 2026 13:39:17 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/b9af516/2147483647/strip/false/crop/6696x3767+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F92%2Fa7f1a7324ad28f54a1d180dbe0cf%2F2305109138.jpg"
       },
       {
-        "title": "NFL broadcast partners join in effort to block new damages trial in Sunday Ticket case",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-broadcast-partners-join-in-effort-to-block-new-damages-trial-in-sunday-ticket-case",
-        "summary": "As the NFL tries to get an appeals court to reconsider the recent decision to order a new trial on damages in the Sunday Ticket antitrust class action, the league is getting…",
+        "title": "Todd Bowles accidentally gave the game ball to Bauer Sharp after Cade Otton's TD catch",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-bowles-accidentally-gave-the-game-ball-to-bauer-sharp-after-cade-ottons-td-catch",
+        "summary": "Buccaneers tight end Cade Otton earned a game ball when he caught the game-winning touchdown pass from Baker Mayfield with no time left in Sunday's win over the Ravens.",
         "source": "nbcsports.com",
-        "date": "Thu, 17 Dec 2026 10:02:09 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/6766f44/2147483647/strip/false/crop/7381x4152+0+386/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2F79%2Fbfc57b2d44adbc2a2e1e45d4eea8%2F2309422378.jpg"
+        "date": "Thu, 17 Dec 2026 13:24:09 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/d7f41ac/2147483647/strip/false/crop/6000x3375+0+313/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa3%2F2e%2F4665da004dc397f98005cc2a0700%2F2309484976.jpg"
       },
       {
-        "title": "Bo Nix: I think you can develop a clutch gene",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-i-think-you-can-develop-a-clutch-gene",
-        "summary": "After the Broncos kicked a field goal on the final play to beat the Jets last Sunday, their head coach Sean Payton said it was not an accident that the team keeps coming through…",
+        "title": "Trevor Lawrence remains out of Jaguars practice on Thursday",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-remains-out-of-jaguars-practice-on-thursday",
+        "summary": "Jaguars quarterback Trevor Lawrence did not practice on Wednesday and he's headed for the same listing on Thursday's injury report.",
         "source": "nbcsports.com",
-        "date": "Thu, 17 Dec 2026 09:49:26 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/6e85fac/2147483647/strip/false/crop/3800x2138+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff0%2Fc5%2F1537caf8437cbc9735b25ba5d81b%2F2309285516.jpg"
+        "date": "Thu, 17 Dec 2026 13:15:34 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/60c2e87/2147483647/strip/false/crop/4767x2681+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd4%2Fb5%2F98f192c64df488e46e16b68c92ad%2F2310383681.jpg"
       },
       {
-        "title": "DJ Moore carries no \"bad blood\" into matchup with Bears",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-carries-no-bad-blood-into-matchup-with-bears",
-        "summary": "Bills wide receiver DJ Moore made one of the biggest plays of his career on a Saturday night in December 2025 when he caught an overtime touchdown pass to beat a division rival in…",
+        "title": "Brandon Aiyuk wasn't on the field for the open portion of Commanders practice",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-wasnt-on-the-field-for-the-open-portion-of-commanders-practice",
+        "summary": "Brandon Aiyuk is on the Commanders' practice squad, so his participation level at daily practice sessions isn't marked on the team's injury reports.",
         "source": "nbcsports.com",
-        "date": "Thu, 17 Dec 2026 09:01:27 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/005d96e/2147483647/strip/false/crop/3749x2109+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F72%2F73%2F32afc7674d18887196e0583a2479%2F2310197286.jpg"
+        "date": "Thu, 17 Dec 2026 13:04:39 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/3ece6ea/2147483647/strip/false/crop/4563x2567+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F10%2F08%2F17c2c12f498f8a242c7cf78c654c%2F2308281472.jpg"
       },
       {
-        "title": "Carnell Tate: Offensive rookie of the year doesn't mean as much as winning",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carnell-tate-offensive-rookie-of-the-year-doesnt-mean-as-much-as-winning",
-        "summary": "Titans head coach Robert Saleh and quarterback Cam Ward did some campaigning on Wednesday.",
+        "title": "PFT's Week 15 2026 NFL picks",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-15-2026-nfl-picks",
+        "summary": "All games picked for Thursday, Saturday, Sunday, Monday.",
         "source": "nbcsports.com",
-        "date": "Thu, 17 Dec 2026 07:14:07 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9a51ac0/2147483647/strip/false/crop/5194x2922+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd7%2Fca%2F7b11d55543feadf82b2af4978ac5%2F2310071023.jpg"
+        "date": "Thu, 17 Dec 2026 13:00:06 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/45a7b11/2147483647/strip/false/crop/5875x3305+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3a%2F1e%2F870f202642379629461a9fb1dada%2F2303539996.jpg"
       }
     ]
   }
