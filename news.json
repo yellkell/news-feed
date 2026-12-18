@@ -1,14 +1,22 @@
 {
-  "updated": "2026-12-18T15:30:41.682Z",
+  "updated": "2026-12-18T20:01:52.507Z",
   "feed": {
     "VR": [
       {
-        "title": "Amazon knocks $40 off AMD’s Ryzen 9 7900X, bringing the 12-core AM5 processor down to $319",
-        "url": "https://mixed-news.com/en/amd-ryzen-9-7900x-12-core-am5-cpu-amazon-319/",
-        "summary": "If you spend much of the evening editing video from a gaming session, the part I’d pay attention to is how long you wait for the finished file.",
+        "title": "Asus’s tri-band Wi-Fi 7 router is $150 off at Amazon, and it has a second 10Gbps port for your gaming PC",
+        "url": "https://mixed-news.com/en/asus-rt-be96u-wifi-7-dual-10gbps-router-amazon-150-off/",
+        "summary": "Say you’ve just upgraded to a 2Gbps fiber plan and your gaming PC still tops out at around a gigabit per second over Ethernet.",
         "source": "mixed-news.com",
-        "date": "Fri, 18 Dec 2026 15:10:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/16x9_2133x1200_highres-ryzen-9-7900x-in-socket.jpg"
+        "date": "Fri, 18 Dec 2026 19:41:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/713dx5SwXVL.jpg"
+      },
+      {
+        "title": "Real VR Fishing Kicks Off Holiday Event This Week On Quest & PC VR",
+        "url": "https://www.uploadvr.com/real-vr-fishing-kicks-off-holiday-event-this-week-on-quest-pc-vr/",
+        "summary": "Real VR Fishing's Holiday Event is live now on Quest and Steam with new challenges and an advent calendar with exclusive rewards.",
+        "source": "uploadvr.com",
+        "date": "Fri, 18 Dec 2026 09:53:57 -0800",
+        "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/RVRF_Holiday_Banner_261215_Landscape.png"
       },
       {
         "title": "New 3D Movies Land on Quest via Peacock as Meta Prepares for VR Glasses",
@@ -19,28 +27,20 @@
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/shrek-movie-quest.png?resize=1536%2C1024&quality=80&ssl=1"
       },
       {
+        "title": "“You can’t keep everyone happy” — BioShock creator’s new shooter Judas gives you three allies and one spare seat",
+        "url": "https://mixed-news.com/en/judas-bioshock-creator-three-allies-escape-mayflower-2027/",
+        "summary": "You have room for one passenger on the way out of the Mayflower, and three people want your help.",
+        "source": "mixed-news.com",
+        "date": "Fri, 18 Dec 2026 18:56:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/gameplay_deputy_ally-e9272af819b45b0ae8bf.jpg"
+      },
+      {
         "title": "HBO Max, Paramount+, AMC+ & More Arrive On Quest, Peacock Gets 3D Movies",
         "url": "https://www.uploadvr.com/hbo-max-paramount-amc-more-arrive-on-quest-peacock-gets-3d-movies/",
         "summary": "HBO Max, Paramount+, AMC+, Kanopy, and Letterboxd have arrived on Quest, while Peacock has added a selection of 3D movies.",
         "source": "uploadvr.com",
         "date": "Thu, 17 Dec 2026 23:59:51 -0800",
         "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/thumb.png"
-      },
-      {
-        "title": "Xbox opens Modern Warfare 4’s first two missions and DMZ to everyone this weekend, even without Game Pass",
-        "url": "https://mixed-news.com/en/xbox-free-play-days-modern-warfare-4-dmz-december-2026/",
-        "summary": "You can play the first two missions of Call of Duty: Modern Warfare 4 on Xbox this weekend without paying for Game Pass.",
-        "source": "mixed-news.com",
-        "date": "Fri, 18 Dec 2026 14:24:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/FY26-Social-FPD_12-17-2026_1920x1080-JPG-2d04a1a2b389bcdd1ddb.jpg"
-      },
-      {
-        "title": "Formation Impressions: A Fun But Difficult Flight",
-        "url": "https://www.uploadvr.com/formation-impressions-a-fun-but-difficult-flight/",
-        "summary": "Formation is a futuristic flight sim that'll test your patience and ability to keep your hand steady in equal measure.",
-        "source": "uploadvr.com",
-        "date": "Thu, 17 Dec 2026 12:15:42 -0800",
-        "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/Formation-VR-Logo-Jets.jpg"
       },
       {
         "title": "Apple Reportedly Scales Back Vision Pro Sales as Store Availability Vanishes",
@@ -53,20 +53,20 @@
     ],
     "AI": [
       {
+        "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+        "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+        "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+        "source": "arstechnica.com",
+        "date": "Fri, 18 Dec 2026 17:23:52 +0000",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg"
+      },
+      {
         "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
         "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology.",
         "source": "theverge.com",
         "date": "2026-12-18T08:00:03-05:00",
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-        "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-        "summary": "The NemesIIS fallout is still very much in play.",
-        "source": "arstechnica.com",
-        "date": "Mon, 14 Dec 2026 21:38:06 +0000",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
       },
       {
         "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
@@ -77,12 +77,12 @@
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
-        "title": "VMware now requires “entitlement-verified logins” to access support articles",
-        "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-        "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+        "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+        "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+        "summary": "The NemesIIS fallout is still very much in play.",
         "source": "arstechnica.com",
-        "date": "Fri, 11 Dec 2026 21:21:37 +0000",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg"
+        "date": "Mon, 14 Dec 2026 21:38:06 +0000",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
       },
       {
         "title": "Congress found a guy they’re madder at than Jensen Huang",
@@ -93,62 +93,62 @@
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
-        "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-        "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-        "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+        "title": "VMware now requires “entitlement-verified logins” to access support articles",
+        "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
         "source": "arstechnica.com",
-        "date": "Thu, 10 Dec 2026 21:02:53 +0000",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/exploit-vulnerability-security-1.jpg"
+        "date": "Fri, 11 Dec 2026 21:21:37 +0000",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg"
       }
     ],
     "NFL": [
       {
-        "title": "Could Bill Belichick and the Bucs be a match?",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/could-bill-belichick-and-the-bucs-be-a-match",
-        "summary": "Seven years ago in March, the Buccaneers laid the foundation for an immediate Super Bowl run by signing long-time Patriots quarterback Tom Brady.",
-        "source": "nbcsports.com",
-        "date": "Fri, 18 Dec 2026 10:05:03 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/d201c83/2147483647/strip/false/crop/4699x2643+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb7%2F9b%2Fecbdf13d4e3e85a002fbc5a6199e%2F2307301625.jpg"
+        "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
+        "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
+        "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
+        "source": "espn.com",
+        "date": "Fri, 18 Dec 2026 14:17:05 EST",
+        "image": ""
       },
       {
-        "title": "Kyle Shanahan: Blocked field goal wasn't a miss by Eddy Pineiro, Chargers were offside",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-blocked-field-goal-wasnt-a-miss-by-eddy-pineiro-chargers-were-offside",
-        "summary": "San Francisco's Eddy Pineiro has been one of the worst kickers in the NFL this season, but coach Kyle Shanahan defended him after Thursday night's win over the Chargers.",
-        "source": "nbcsports.com",
-        "date": "Fri, 18 Dec 2026 09:42:52 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/dec0b11/2147483647/strip/false/crop/3600x2025+0+308/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F85%2Fc6%2Fd105dc4843febe0523d79b86ca43%2F2309732157.jpg"
+        "title": "Jaguars QB Lawrence remains in concussion protocol, won't play vs. Texans",
+        "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
+        "summary": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
+        "source": "espn.com",
+        "date": "Fri, 18 Dec 2026 14:02:57 EST",
+        "image": ""
       },
       {
-        "title": "Brandon Aiyuk is not expected to play against the Falcons",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-is-not-expected-to-play-against-the-falcons",
-        "summary": "It looks like wide receiver Brandon Aiyuk will not be in the Commanders lineup against the Falcons on Sunday.",
-        "source": "nbcsports.com",
-        "date": "Fri, 18 Dec 2026 09:31:41 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/93080cd/2147483647/strip/false/crop/4326x2433+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2F33%2Fe6922abd4a8eb9de406b89a22940%2F2307907889.jpg"
+        "title": "Bucs rule Irving out, say RB's 'safety and well-being' are top priority",
+        "url": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being",
+        "summary": "Tampa Bay running back Bucky Irving has been ruled out for Sunday's game against the Saints, with the Bucs saying his \"safety and well-being\" are a priority.",
+        "source": "espn.com",
+        "date": "Fri, 18 Dec 2026 14:02:57 EST",
+        "image": ""
       },
       {
-        "title": "Brock Purdy: Experience from 2023 helps me stay focused amid MVP talk",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-experience-from-2023-helps-me-stay-focused-amid-mvp-talk",
-        "summary": "49ers quarterback Brock Purdy helped his MVP case against the Chargers on Thursday night by throwing for 327 yards and three touchdowns in a 31-21 win and he addressed playing amid…",
-        "source": "nbcsports.com",
-        "date": "Fri, 18 Dec 2026 08:48:09 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/7c56ec2/2147483647/strip/false/crop/3099x1743+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7d%2F8e%2F3ebb627f4242a0971cbc9d364808%2F2309737286.jpg"
+        "title": "Browns RB Judkins again ruled out; WR Boston iffy vs. Giants",
+        "url": "https://www.espn.com/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion",
+        "summary": "The Browns ruled out RB Quinshon Judkins for Sunday's game at the Giants as he continues to recover from a concussion, while WR Denzel Boston is questionable.",
+        "source": "espn.com",
+        "date": "Fri, 18 Dec 2026 14:02:57 EST",
+        "image": ""
       },
       {
-        "title": "Aaron Donald: Comeback hasn't been what I expected, just want to finish strong",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-donald-comeback-hasnt-been-what-i-expected-just-want-to-finish-strong",
-        "summary": "When Aaron Donald decided to come out of retirement this summer, there were a lot of predictions that his return and the addition of Myles Garrett would make the Rams the team to…",
-        "source": "nbcsports.com",
-        "date": "Fri, 18 Dec 2026 07:06:00 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/0a53015/2147483647/strip/false/crop/4267x2400+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe7%2Fb8%2Febd978d2494ba85b380e5df4f27b%2F2308593377.jpg"
+        "title": "Aiyuk out again as Commanders debut remains on hold",
+        "url": "https://www.espn.com/nfl/story/_/id/50818514/brandon-aiyuk-likely-make-commanders-debut-week",
+        "summary": "Wide receiver Brandon Aiyuk won't make his Commanders debut this week, with coach Dan Quinn saying, \"He's just not there yet.\"",
+        "source": "espn.com",
+        "date": "Fri, 18 Dec 2026 14:02:57 EST",
+        "image": ""
       },
       {
-        "title": "Dak Prescott: I'll check other scores, but we have to focus on winning",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-ill-check-other-scores-but-we-have-to-focus-on-winning",
-        "summary": "The Cowboys have done plenty of damage to their playoff hopes over their first 13 games and any remaining hope of advancing to the postseason could be snuffed out on Sunday.",
-        "source": "nbcsports.com",
-        "date": "Fri, 18 Dec 2026 06:44:32 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9cc7ed6/2147483647/strip/false/crop/5081x2858+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F38%2Ff6%2F80c69ba2443abd5fed039b6c78ff%2F2310073574.jpg"
+        "title": "Steelers' Metcalf explains root of MNF sideline frustration: 'I hate losing'",
+        "url": "https://www.espn.com/nfl/story/_/id/50811905/steelers-dk-metcalf-explains-root-mnf-sideline-frustration",
+        "summary": "Steelers wide receiver DK Metcalf on Thursday explained the root of his frustrations Monday night and downplayed the tense moment.",
+        "source": "espn.com",
+        "date": "Fri, 18 Dec 2026 14:02:57 EST",
+        "image": ""
       }
     ]
   }
