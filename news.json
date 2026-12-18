@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-18T20:01:52.507Z",
+  "updated": "2026-12-18T23:39:33.304Z",
   "feed": {
     "VR": [
       {
-        "title": "Asus’s tri-band Wi-Fi 7 router is $150 off at Amazon, and it has a second 10Gbps port for your gaming PC",
-        "url": "https://mixed-news.com/en/asus-rt-be96u-wifi-7-dual-10gbps-router-amazon-150-off/",
-        "summary": "Say you’ve just upgraded to a 2Gbps fiber plan and your gaming PC still tops out at around a gigabit per second over Ethernet.",
+        "title": "Path of Exile 2 will halve the cost of building an endgame army and give you a clearer way to keep it after a wipe",
+        "url": "https://mixed-news.com/en/path-of-exile-2-conquerors-troops-gold-cost-retreat/",
+        "summary": "If you’ve just watched your entire army fall at Sevira’s Castle in Path of Exile 2, you may still be able to save it.",
         "source": "mixed-news.com",
-        "date": "Fri, 18 Dec 2026 19:41:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/713dx5SwXVL.jpg"
+        "date": "Fri, 18 Dec 2026 23:28:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_e91a68cabd08ce676bb1a554a0205ac8b0ca6221.1920x1080.jpg"
       },
       {
         "title": "Real VR Fishing Kicks Off Holiday Event This Week On Quest & PC VR",
@@ -27,12 +27,12 @@
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/shrek-movie-quest.png?resize=1536%2C1024&quality=80&ssl=1"
       },
       {
-        "title": "“You can’t keep everyone happy” — BioShock creator’s new shooter Judas gives you three allies and one spare seat",
-        "url": "https://mixed-news.com/en/judas-bioshock-creator-three-allies-escape-mayflower-2027/",
-        "summary": "You have room for one passenger on the way out of the Mayflower, and three people want your help.",
+        "title": "Into the Radius 2 brings back a familiar factory in VR, but your progress could lock you out of its new missions",
+        "url": "https://mixed-news.com/en/into-the-radius-2-pobeda-factory-beta-save-missions/",
+        "summary": "Two things can stop you in your tracks at Pobeda Factory in the Steam beta for Into the Radius 2.",
         "source": "mixed-news.com",
-        "date": "Fri, 18 Dec 2026 18:56:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/gameplay_deputy_ally-e9272af819b45b0ae8bf.jpg"
+        "date": "Fri, 18 Dec 2026 21:57:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_ea7713d0b5b179bbda1ef9e8ba20c368a9bf7d19.1920x1080.jpg"
       },
       {
         "title": "HBO Max, Paramount+, AMC+ & More Arrive On Quest, Peacock Gets 3D Movies",
@@ -53,6 +53,30 @@
     ],
     "AI": [
       {
+        "title": "ChatGPT’s Skydive voice control is now on Windows",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
+        "source": "theverge.com",
+        "date": "2026-12-18T18:04:08-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+        "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+        "source": "arstechnica.com",
+        "date": "Fri, 18 Dec 2026 22:55:08 +0000",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
+      },
+      {
+        "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+        "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.",
+        "source": "theverge.com",
+        "date": "2026-12-18T17:37:33-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
         "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
         "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
         "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
@@ -69,86 +93,62 @@
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
-        "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-        "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants.",
-        "source": "theverge.com",
-        "date": "2026-12-17T21:01:55-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
         "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
         "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
         "summary": "The NemesIIS fallout is still very much in play.",
         "source": "arstechnica.com",
         "date": "Mon, 14 Dec 2026 21:38:06 +0000",
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
-      },
-      {
-        "title": "Congress found a guy they’re madder at than Jensen Huang",
-        "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-        "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy.",
-        "source": "theverge.com",
-        "date": "2026-12-17T16:56:23-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "title": "VMware now requires “entitlement-verified logins” to access support articles",
-        "url": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-        "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
-        "source": "arstechnica.com",
-        "date": "Fri, 11 Dec 2026 21:21:37 +0000",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg"
       }
     ],
     "NFL": [
       {
-        "title": "49ers win but lose Evans to new Achilles injury, Samuel to shoulder issue",
-        "url": "https://www.espn.com/nfl/story/_/id/50816194/niners-lose-mike-evans-deebo-samuel-injuries-vs-chargers",
-        "summary": "Niners receivers Mike Evans (Achilles) and Deebo Samuel left with injuries in Thursday night's win over the Chargers as the team closes in on the NFC's No. 1 seed.",
-        "source": "espn.com",
-        "date": "Fri, 18 Dec 2026 14:17:05 EST",
-        "image": ""
+        "title": "Ravens cutting Riley Patterson, Tyler Loop will kick Sunday vs. Steelers",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers",
+        "summary": "The Ravens are making a change at kicker for Sunday's game against the Steelers.",
+        "source": "nbcsports.com",
+        "date": "Fri, 18 Dec 2026 17:46:14 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/c3df7cc/2147483647/strip/false/crop/3236x1820+0+196/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffc%2F7a%2Fbd671a7647b28ab62d9d363068d7%2F2303585273.jpg"
       },
       {
-        "title": "Jaguars QB Lawrence remains in concussion protocol, won't play vs. Texans",
-        "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans",
-        "summary": "Jaguars quarterback Trevor Lawrence will not play against the Texans as he remains in the concussion protocol, coach Liam Coen told reporters.",
-        "source": "espn.com",
-        "date": "Fri, 18 Dec 2026 14:02:57 EST",
-        "image": ""
+        "title": "Texans rule out two, list six as questionable",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-rule-out-two-list-six-as-questionable",
+        "summary": "Unlike the Jaguars, the Texans will have their quarterback.",
+        "source": "nbcsports.com",
+        "date": "Fri, 18 Dec 2026 17:44:20 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/40e7672/2147483647/strip/false/crop/4340x2441+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F63%2Fcf29cc7548c3a2a5ed3301561470%2F2309204729.jpg"
       },
       {
-        "title": "Bucs rule Irving out, say RB's 'safety and well-being' are top priority",
-        "url": "https://www.espn.com/nfl/story/_/id/50819146/bucs-bucky-irving-focus-safety-well-being",
-        "summary": "Tampa Bay running back Bucky Irving has been ruled out for Sunday's game against the Saints, with the Bucs saying his \"safety and well-being\" are a priority.",
-        "source": "espn.com",
-        "date": "Fri, 18 Dec 2026 14:02:57 EST",
-        "image": ""
+        "title": "Cardinals list Jeremiyah Love as questionable to face Jets",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-list-jeremiyah-love-as-questionable-to-face-jets",
+        "summary": "Cardinals rookie running back Jeremiyah Love could make his return from injured reserve for this Sunday's game against the Jets.",
+        "source": "nbcsports.com",
+        "date": "Fri, 18 Dec 2026 17:01:10 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/990bbc6/2147483647/strip/false/crop/3941x2217+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2F06%2F2afe4a1a451bb0951f3c285fd582%2F2300428734.jpg"
       },
       {
-        "title": "Browns RB Judkins again ruled out; WR Boston iffy vs. Giants",
-        "url": "https://www.espn.com/nfl/story/_/id/50819938/browns-rb-quinshon-judkins-again-ruled-concussion",
-        "summary": "The Browns ruled out RB Quinshon Judkins for Sunday's game at the Giants as he continues to recover from a concussion, while WR Denzel Boston is questionable.",
-        "source": "espn.com",
-        "date": "Fri, 18 Dec 2026 14:02:57 EST",
-        "image": ""
+        "title": "Seahawks elevate CB Michael Dansby, S Maxen Hook for Saturday's game",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-elevate-cb-michael-dansby-s-maxen-hook-for-saturdays-game",
+        "summary": "The Seahawks have added a pair of defensive backs to the roster for Saturday's game against the Eagles.",
+        "source": "nbcsports.com",
+        "date": "Fri, 18 Dec 2026 16:46:39 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/65bc074/2147483647/strip/false/crop/4000x2250+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2Fc1%2F5d244e5443f8a8341c63b27cd09a%2F2290679432.jpg"
       },
       {
-        "title": "Aiyuk out again as Commanders debut remains on hold",
-        "url": "https://www.espn.com/nfl/story/_/id/50818514/brandon-aiyuk-likely-make-commanders-debut-week",
-        "summary": "Wide receiver Brandon Aiyuk won't make his Commanders debut this week, with coach Dan Quinn saying, \"He's just not there yet.\"",
-        "source": "espn.com",
-        "date": "Fri, 18 Dec 2026 14:02:57 EST",
-        "image": ""
+        "title": "Commanders list Antonio Williams as questionable for Sunday",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-list-antonio-williams-as-questionable-for-sunday",
+        "summary": "The Commanders are leaving the door open for rookie wide receiver Antonio Williams to return to the lineup against the Falcons.",
+        "source": "nbcsports.com",
+        "date": "Fri, 18 Dec 2026 16:40:29 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/b9e9486/2147483647/strip/false/crop/5417x3047+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2Fd2%2Fc54d58cd4086b6b06c1ea36654b3%2F2308281045.jpg"
       },
       {
-        "title": "Steelers' Metcalf explains root of MNF sideline frustration: 'I hate losing'",
-        "url": "https://www.espn.com/nfl/story/_/id/50811905/steelers-dk-metcalf-explains-root-mnf-sideline-frustration",
-        "summary": "Steelers wide receiver DK Metcalf on Thursday explained the root of his frustrations Monday night and downplayed the tense moment.",
-        "source": "espn.com",
-        "date": "Fri, 18 Dec 2026 14:02:57 EST",
-        "image": ""
+        "title": "Steelers sign K Michael Badgley to the practice squad",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-sign-k-michael-badgley-to-the-practice-squad",
+        "summary": "The Steelers added a veteran kicker to their practice squad on Friday as insurance against Chris Boswell's back injury.",
+        "source": "nbcsports.com",
+        "date": "Fri, 18 Dec 2026 16:31:19 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/b6cc6a5/2147483647/strip/false/crop/6097x3430+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2Fa8%2Feb19ca86497090fb70eff4b0125e%2F2255583013.jpg"
       }
     ]
   }
