@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-21T08:12:23.586Z",
+  "updated": "2026-12-21T17:54:44.887Z",
   "feed": {
     "VR": [
+      {
+        "title": "Exclusive: This is Motorola’s Moto AI Pin, a wearable 4K camera that covers its lens when you’re not using it",
+        "url": "https://mixed-news.com/en/motorola-moto-ai-pin-qira-camera-pendant/",
+        "summary": "Motorola’s Moto AI Pin looks a lot like a locket, right down to the little ring that holds it to a cord.",
+        "source": "mixed-news.com",
+        "date": "Mon, 21 Dec 2026 16:00:14 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/moto-ai-pin-black-pendant-mixed.webp"
+      },
+      {
+        "title": "‘GTA VI’ Comes to VR in Unofficial Mod (and why you might want to wait)",
+        "url": "https://roadtovr.com/gta-vi-pc-vr-mod-quest-3/",
+        "summary": "GTA VI (2026) isn’t even officially available on PC yet, although that certainly hasn’t stopped the community from trying, and even bringing unofficial PC VR support too.",
+        "source": "roadtovr.com",
+        "date": "Mon, 21 Dec 2026 09:12:34 +0000",
+        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/gta-6.jpg?resize=1800%2C1200&quality=89&ssl=1"
+      },
       {
         "title": "CNN’s The Vanishing Edge Takes You To The Top Of The World In Apple Immersive Video",
         "url": "https://www.uploadvr.com/cnns-the-vanishing-edge-takes-you-to-the-top-of-the-world-in-apple-immersive-video/",
@@ -9,6 +25,14 @@
         "source": "uploadvr.com",
         "date": "Sat, 19 Dec 2026 09:11:09 -0800",
         "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/KF-TVA-WW-TheVanishingEdge.png"
+      },
+      {
+        "title": "Meta's Realistic Hologram Avatars Begin Rolling Out On Meta Ray-Ban Display In The US",
+        "url": "https://www.uploadvr.com/metas-realistic-hologram-avatars-begin-rolling-out-on-meta-ray-ban-display-in-the-us/",
+        "summary": "Meta's realistic Hologram avatars are now rolling out in Early Access to Meta Ray-Ban Display owners in the US, initially for WhatsApp video calls.",
+        "source": "uploadvr.com",
+        "date": "Sat, 19 Dec 2026 06:21:47 -0800",
+        "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/thumb-1.png"
       },
       {
         "title": "Real VR Fishing gives you a better shot at hooking a shark, but you’ll have to give up a smaller catch first",
@@ -25,40 +49,16 @@
         "source": "roadtovr.com",
         "date": "Fri, 18 Dec 2026 14:46:32 +0000",
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/shrek-movie-quest.png?resize=1536%2C1024&quality=80&ssl=1"
-      },
-      {
-        "title": "Meta's Realistic Hologram Avatars Begin Rolling Out On Meta Ray-Ban Display In The US",
-        "url": "https://www.uploadvr.com/metas-realistic-hologram-avatars-begin-rolling-out-on-meta-ray-ban-display-in-the-us/",
-        "summary": "Meta's realistic Hologram avatars are now rolling out in Early Access to Meta Ray-Ban Display owners in the US, initially for WhatsApp video calls.",
-        "source": "uploadvr.com",
-        "date": "Sat, 19 Dec 2026 06:21:47 -0800",
-        "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/thumb-1.png"
-      },
-      {
-        "title": "HTC’s Vive Focus Vision is $130 off at Amazon, but SteamVR players should check what’s missing from the box",
-        "url": "https://mixed-news.com/en/htc-vive-focus-vision-130-off-amazon-steamvr-displayport-kit/",
-        "summary": "There are two versions of the Vive Focus Vision package worth distinguishing if you’re shopping for a SteamVR headset.",
-        "source": "mixed-news.com",
-        "date": "Sat, 19 Dec 2026 11:52:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/vive-focus-vision-vr-gaming-use-case-1920.jpg"
-      },
-      {
-        "title": "Apple Reportedly Scales Back Vision Pro Sales as Store Availability Vanishes",
-        "url": "https://roadtovr.com/apple-vision-pro-scaled-back-store-availablity-discontinued/",
-        "summary": "According to a new report from Bloomberg’s Mark Gurman, Apple appears to be scaling back sales of Vision Pro, as availability of the $3,700 mixed reality headset has all but dried…",
-        "source": "roadtovr.com",
-        "date": "Thu, 17 Dec 2026 10:42:27 +0000",
-        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/apple-vision-pro-2-1.jpg?resize=1538%2C865&quality=89&ssl=1"
       }
     ],
     "AI": [
       {
-        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-        "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another…",
+        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+        "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+        "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott,…",
         "source": "theverge.com",
-        "date": "2026-12-20T21:03:04-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-21T10:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
       },
       {
-        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-        "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
+        "title": "Instinct is the first AI agent given access to Amazon listings",
+        "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations.",
         "source": "theverge.com",
-        "date": "2026-12-20T06:59:15-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-21T09:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg"
       },
       {
-        "title": "The year AI got better, and the backlash got worse",
-        "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-        "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it.",
+        "title": "When we look at AI all we see is ourselves",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+        "summary": "Most of the time, when people talk about AI, the only thing they see is themselves.",
         "source": "theverge.com",
-        "date": "2026-12-19T10:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-21T07:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "With Cowboys eliminated, Brian Schottenheimer's future becomes the focal point",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-cowboys-eliminated-brian-schottenheimers-future-becomes-the-focal-point",
-        "summary": "After the Cowboys lost to the Seahawks to cap Week 13, owner and G.M.",
+        "title": "Gayle Benson: Plan for Saints has been decided \"for months\"",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/gayle-benson-plan-for-saints-has-been-decided-for-months",
+        "summary": "Saints owner Gayle Benson has said repeatedly in recent weeks that she'll make, and announce, any decisions about the football operations when the season ends.",
         "source": "nbcsports.com",
-        "date": "Sun, 20 Dec 2026 23:56:35 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/25944ce/2147483647/strip/false/crop/8192x4608+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2f%2Fe0%2F9d43e65143579167b6c5973317b2%2F2310259955.jpg"
+        "date": "Mon, 21 Dec 2026 12:47:38 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/acc1afe/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd6%2F26%2Fe4a392c64843b14f05eb9f49828a%2F2308700158.jpg"
       },
       {
-        "title": "As Buccaneers focus on supporting Bucky Irving, he had no locker at Sunday's game",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/as-buccaneers-focus-on-supporting-bucky-irving-he-had-no-locker-at-sundays-game",
-        "summary": "As Buccaneers running back Bucky Irving's playing career remains fluid at best, the team has one concern only — supporting Bucky Irving as a human being.",
-        "source": "nbcsports.com",
-        "date": "Sun, 20 Dec 2026 23:40:36 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/a49121c/2147483647/strip/false/crop/6000x3375+0+313/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F48%2Fcf%2Fc6c25a6a43318caa2122579f8ba6%2F2309483420.jpg"
+        "title": "Rams hopeful Adams can play vs. Seahawks with WR returning to practice",
+        "url": "https://www.espn.com/nfl/story/_/id/50849417/rams-wr-davante-adams-return-practice-week",
+        "summary": "Rams WR Davante Adams will return to practice this week with the \"hope that he's going to maybe be able to play on Friday\" against the Seahawks.",
+        "source": "espn.com",
+        "date": "Mon, 21 Dec 2026 12:26:33 EST",
+        "image": ""
       },
       {
-        "title": "Sunday Night Football: Lions defense bullies Kirk Cousins, Detroit beats Minnesota 27-24",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-lions-defense-bullies-kirk-cousins-detroit-beats-minnesota-27-24",
-        "summary": "Detroit sacked Cousins seven times and got a pick-six, moving to 11-3 on the season.",
+        "title": "Browns LB Quincy Williams is in the concussion protocol",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-lb-quincy-williams-is-in-the-concussion-protocol",
+        "summary": "The Browns' playoff odds took a blow on Sunday with a loss to the Giants and their bid for a win in Week 16 could come without one of their starting linebackers.",
         "source": "nbcsports.com",
-        "date": "Sun, 20 Dec 2026 23:34:28 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/dcbe446/2147483647/strip/false/crop/3198x1799+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd0%2F3c%2F774596084ed597ed10623eb3bc39%2F2310952651.jpg"
+        "date": "Mon, 21 Dec 2026 12:29:51 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/a4d7e7b/2147483647/strip/false/crop/3281x1846+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc9%2F6f%2Ff11b4f154f46aa7b9c96dfa51a97%2F2310927354.jpg"
       },
       {
-        "title": "Lions take 24-17 lead with D.J. Reed pick-six in fourth quarter",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-take-24-17-lead-with-d-j-reed-pick-six-in-fourth-quarter",
-        "summary": "Minnesota QB Kirk Cousins has now thrown an interception in seven consecutive games, the longest streak of his career.",
-        "source": "nbcsports.com",
-        "date": "Sun, 20 Dec 2026 22:44:21 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/072e7a7/2147483647/strip/false/crop/4964x2792+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fed%2F34%2F8e12c0644d15967a8c66fd62b07b%2F2026-12-06t174243z-1532950657-mt1usatoday30526861-rtrmadp-3-detroit-lions-cornerback-d-j-reed-4-warms-up-ahead-of-the.jpg"
+        "title": "Source: Titans star rookie WR Tate has low-grade ankle sprain, is week-to-week",
+        "url": "https://www.espn.com/nfl/story/_/id/50848741/titans-star-rookie-wr-carnell-tate-low-ankle-sprain",
+        "summary": "Tests on Titans WR Carnell Tate's ankle revealed a low-grade ankle sprain that is expected to leave him week-to-week, a source told ESPN's Adam Schefter.",
+        "source": "espn.com",
+        "date": "Mon, 21 Dec 2026 12:26:33 EST",
+        "image": ""
       },
       {
-        "title": "Justin Jefferson scores 7-yard touchdown, Vikings-Lions tied at 17-17",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-scores-7-yard-touchdown-vikings-lions-tied-at-17-17",
-        "summary": "Kirk Cousins tossed his second touchdown of the game midway through the third quarter.",
-        "source": "nbcsports.com",
-        "date": "Sun, 20 Dec 2026 22:32:19 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/8ed8476/2147483647/strip/false/crop/4242x2386+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F19%2Ff4%2Fe5059e9d4e9ebac4116acafb3d98%2F2310251020.jpg"
+        "title": "Frustrated Warren says Steelers lacking game plan, culture after tie vs. Ravens",
+        "url": "https://www.espn.com/nfl/story/_/id/50843428/jaylen-warren-says-steelers-lacking-game-plan-culture",
+        "summary": "Jaylen Warren said the Steelers were missing a game plan and culture after their unsettling tie Sunday against the Ravens.",
+        "source": "espn.com",
+        "date": "Mon, 21 Dec 2026 12:26:33 EST",
+        "image": ""
       },
       {
-        "title": "Amon-Ra St. Brown downgraded to out with ribs injury",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-downgraded-to-out-with-ribs-injury",
-        "summary": "The Lions will have to play the rest of Sunday's game against the Vikings without their best receiver.",
+        "title": "Jesse Minter does not rule out playing Joe Fagnano at QB in last three weeks",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-does-not-rule-out-playing-joe-fagnano-at-qb-in-last-three-weeks",
+        "summary": "When the Ravens traded for Jacoby Brissett on Nov. 6, the hope was that he could help keep the team afloat until Lamar Jackson was ready to return for a postseason run.",
         "source": "nbcsports.com",
-        "date": "Sun, 20 Dec 2026 22:24:22 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/1901d0f/2147483647/strip/false/crop/8256x4644+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fce%2F1b%2F86c0dfd24a2bb7bf5cea9f23093a%2F2026-12-21t010621z-1918670250-mt1usatoday30639147-rtrmadp-3-nfl-detroit-lions-at-minnesota-vikings.jpg"
+        "date": "Mon, 21 Dec 2026 12:26:10 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/86bd71c/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F84%2Fa9%2F11a3bce84abbb7191fb728999aeb%2F2309483363.jpg"
       }
     ]
   }
