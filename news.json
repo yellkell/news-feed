@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-22T19:45:39.277Z",
+  "updated": "2026-12-23T00:04:53.451Z",
   "feed": {
     "VR": [
+      {
+        "title": "Kaiju Battle Simulator Impressions: Basically Good Mech V Monster Combat",
+        "url": "https://www.uploadvr.com/kaiju-battle-simulator-impressions-basically-good-mech-v-monster-combat/",
+        "summary": "Kaiju Battle Simulator is a fairly basic but entertaining mech battle game that lets you channel the Pacific Rim films, and tackle giant monsters raging against a city.",
+        "source": "uploadvr.com",
+        "date": "Tue, 22 Dec 2026 12:02:51 -0800",
+        "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/Screenshot-2026-12-19-003257.png"
+      },
       {
         "title": "The cat that trashed Granny’s house in VR is back, and this time you can take those paws underwater",
         "url": "https://mixed-news.com/en/i-am-cat-vacation-vr-steam-beach-underwater/",
@@ -17,14 +25,6 @@
         "source": "roadtovr.com",
         "date": "Tue, 22 Dec 2026 10:45:35 +0000",
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/meta-holograms.jpg?resize=1920%2C1080&quality=89&ssl=1"
-      },
-      {
-        "title": "CNN’s The Vanishing Edge Takes You To The Top Of The World In Apple Immersive Video",
-        "url": "https://www.uploadvr.com/cnns-the-vanishing-edge-takes-you-to-the-top-of-the-world-in-apple-immersive-video/",
-        "summary": "You can now join CNN’s Bill Weir on an expedition to the Arctic ice pack in The Vanishing Edge, a free 27-minute Apple Immersive Video for Apple Vision Pro.",
-        "source": "uploadvr.com",
-        "date": "Sat, 19 Dec 2026 09:11:09 -0800",
-        "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/KF-TVA-WW-TheVanishingEdge.png"
       },
       {
         "title": "A solo developer built a VR toy box with thousands of pieces so you can make your own miniature worlds",
@@ -43,22 +43,22 @@
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/roadtovr-favorite-2026.jpg?resize=1920%2C1080&quality=89&ssl=1"
       },
       {
-        "title": "Meta's Realistic Hologram Avatars Begin Rolling Out On Meta Ray-Ban Display In The US",
-        "url": "https://www.uploadvr.com/metas-realistic-hologram-avatars-begin-rolling-out-on-meta-ray-ban-display-in-the-us/",
-        "summary": "Meta's realistic Hologram avatars are now rolling out in Early Access to Meta Ray-Ban Display owners in the US, initially for WhatsApp video calls.",
+        "title": "CNN’s The Vanishing Edge Takes You To The Top Of The World In Apple Immersive Video",
+        "url": "https://www.uploadvr.com/cnns-the-vanishing-edge-takes-you-to-the-top-of-the-world-in-apple-immersive-video/",
+        "summary": "You can now join CNN’s Bill Weir on an expedition to the Arctic ice pack in The Vanishing Edge, a free 27-minute Apple Immersive Video for Apple Vision Pro.",
         "source": "uploadvr.com",
-        "date": "Sat, 19 Dec 2026 06:21:47 -0800",
-        "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/thumb-1.png"
+        "date": "Sat, 19 Dec 2026 09:11:09 -0800",
+        "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/KF-TVA-WW-TheVanishingEdge.png"
       }
     ],
     "AI": [
       {
-        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-        "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.",
+        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members…",
         "source": "theverge.com",
-        "date": "2026-12-22T08:27:18-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-22T17:54:35-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
       },
       {
-        "title": "Meta Muses can now talk to each other",
-        "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-        "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals.",
+        "title": "Mathematicians challenge OpenAI to show its receipts",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.",
         "source": "theverge.com",
-        "date": "2026-12-22T05:41:22-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-22T14:43:10-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg"
       },
       {
-        "title": "Nvidia scandal propels Congress to crack down on chip exports",
-        "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-        "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of…",
+        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+        "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.",
         "source": "theverge.com",
-        "date": "2026-12-21T18:05:26-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-22T08:27:18-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "NFL plays on five straight days, for the first time ever",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-plays-on-five-straight-days-for-the-first-time-ever",
-        "summary": "The NFL has stolen Christmas from the NBA.",
+        "title": "WR DeVonta Smith, TE Dallas Goedert estimated as full participants Tuesday",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-devonta-smith-te-dallas-goedert-estimated-as-full-participants-tuesday",
+        "summary": "Eagles running back Saquon Barkley remained a non-participant on Tuesday's estimated practice report.",
         "source": "nbcsports.com",
-        "date": "Tue, 22 Dec 2026 14:40:55 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/c261aec/2147483647/strip/false/crop/6000x3375+0+313/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff1%2Fee%2Fc56b43ef4020b8004637f5f9b370%2F2191426277.jpg"
+        "date": "Tue, 22 Dec 2026 19:02:32 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/f358107/2147483647/strip/false/crop/8640x4860+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F15%2Fc9%2F714874dd4e2dacafa1c052a096a6%2F2311060139.jpg"
       },
       {
-        "title": "Chris Jones: Super Bowl berth \"is so far-fetched\" for Chiefs",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chris-jones-super-bowl-berth-is-so-far-fetched-for-chiefs",
-        "summary": "Earlier this season, it appeared that the Chiefs would be viable contenders to get back to the Super Bowl.",
+        "title": "Cardinals place TE Teagan Quitoriano on IR",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-place-te-teagan-quitoriano-on-ir",
+        "summary": "The Cardinals placed tight end Teagan Quitoriano on injured reserve Tuesday, ending his season.",
         "source": "nbcsports.com",
-        "date": "Tue, 22 Dec 2026 14:04:15 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/f29258d/2147483647/strip/false/crop/4497x2530+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff8%2F80%2Fe140882e4c5eb971699c43d614a2%2F2311132158.jpg"
+        "date": "Tue, 22 Dec 2026 18:18:26 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/a8a08bc/2147483647/strip/false/crop/4500x2531+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fab%2F92%2F219105ea40c584a192d1a2227057%2F2304374137.jpg"
       },
       {
-        "title": "NFL Playoff Picture 2026: Bills, 49ers can clinch No. 1 seeds in Week 16",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-bills-49ers-can-clinch-no-1-seeds-in-week-16",
-        "summary": "The top of the AFC could be decided largely by the Christmas Day matchup between the Broncos and Bills.",
+        "title": "Bills list Greg Rousseau as limited in practice",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-list-greg-rousseau-as-limited-in-practice",
+        "summary": "The Bills have played their last two games without linebacker Greg Rousseau and they said he would have remained a limited practice participant on Tuesday.",
         "source": "nbcsports.com",
-        "date": "Tue, 22 Dec 2026 13:44:29 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/fd6791d/2147483647/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fhdliveextra-a.akamaihd.net%2FHD%2Fimage_sports%2FNBCU_Sports_Group_-_nbcsports%2F390%2F55%2Fnbc_pft_capitalonereports_261222.jpg"
+        "date": "Tue, 22 Dec 2026 18:09:47 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/15c8130/2147483647/strip/false/crop/7263x4085+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F2d%2F7a33888b4820813df26acb2be4d9%2F2303067109.jpg"
       },
       {
-        "title": "Zac Taylor: Joe Burrow will be limited with \"soreness,\" but will play Saturday vs. Colts",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-joe-burrow-will-be-limited-with-soreness-but-will-play-saturday-vs-colts",
-        "summary": "While Joe Burrow is slated to be on the injury report this week, he should still be fine to play in Saturday's game against the Colts.",
+        "title": "Stefon Diggs, Frankie Luvu listed as out of Commanders practice Tuesday",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-frankie-luvu-listed-as-out-of-commanders-practice-tuesday",
+        "summary": "The Commanders listed a number of players as out of practice on Tuesday's injury report, including wide receiver Stefon Diggs.",
         "source": "nbcsports.com",
-        "date": "Tue, 22 Dec 2026 13:23:16 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/44f32a7/2147483647/strip/false/crop/3594x2022+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2Ff2%2Fed53e364439193e2503954b8d5cc%2F2310882952.jpg"
+        "date": "Tue, 22 Dec 2026 17:54:14 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/17a11c4/2147483647/strip/false/crop/2952x1661+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa8%2Fe1%2Fb0d444bc4c7bb3bb8bbb8d56c0c8%2F2309840156.jpg"
       },
       {
-        "title": "Texans are out of contention, but in prime time next two weeks vs. Eagles and Packers",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-are-out-of-contention-but-in-prime-time-next-two-weeks-vs-eagles-and-packers",
-        "summary": "The NFL tries to schedule late-season, prime time games that feature playoff contenders.",
+        "title": "Dolphins sign OT Alan Herron off Saints' practice squad",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-ot-alan-herron-off-saints-practice-squad",
+        "summary": "The Dolphins signed offensive tackle Alan Herron off the Saints' practice squad, the team announced Tuesday.",
         "source": "nbcsports.com",
-        "date": "Tue, 22 Dec 2026 13:01:31 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/fa53139/2147483647/strip/false/crop/5283x2972+0+275/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F96%2F62%2Fabf034d147efad42317183f5388e%2F2309537743.jpg"
+        "date": "Tue, 22 Dec 2026 17:42:59 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/b0494df/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2Fbf%2F68fb81b44d49bdf0fc6a688af69b%2F2290659090.jpg"
       },
       {
-        "title": "Memphis defensive lineman Xavier Miles dies after medical emergency at practice facility",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/memphis-defensive-lineman-xavier-miles-dies-after-medical-emergency-at-practice-facility",
-        "summary": "Xavier Miles, a defensive lineman on the University of Memphis football team, has died after suffering a medical emergency at the team's practice facility.",
+        "title": "Colts put LB C.J. Allen, DL Grover Stewart on IR",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-put-lb-c-j-allen-dl-grover-stewart-on-ir",
+        "summary": "The Colts announced on Tuesday that a pair of defensive players will miss the rest of the season.",
         "source": "nbcsports.com",
-        "date": "Tue, 22 Dec 2026 12:46:30 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/ba66bbb/2147483647/strip/false/crop/7241x4073+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F70%2Fc3%2F1ea47cae435aa5d8d19540fc2a03%2F2237586156.jpg"
+        "date": "Tue, 22 Dec 2026 17:38:32 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/31b3eca/2147483647/strip/false/crop/6348x3571+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2a%2F6f%2F606f61ff4466829e68f7e3cc806f%2F2307092667.jpg"
       }
     ]
   }
