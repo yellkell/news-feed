@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:47:31.109Z",
+  "updated": "2026-12-24T18:07:38.253Z",
   "feed": {
     "VR": [
       {
@@ -53,12 +53,12 @@
     ],
     "AI": [
       {
-        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-        "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had…",
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
         "source": "theverge.com",
-        "date": "2026-12-24T05:50:37-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-24T13:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
       },
       {
-        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-        "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they…",
         "source": "theverge.com",
-        "date": "2026-12-23T11:07:21-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-24T08:08:03-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg"
       },
       {
-        "title": "Claude is refusing to do a ton of math now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-        "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
+        "title": "The night sky is not your server farm",
+        "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just…",
         "source": "theverge.com",
-        "date": "2026-12-23T10:13:22-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-24T07:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "Dan Campbell: Cam Skattebo has a style of running that you don't see anymore",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-cam-skattebo-has-a-style-of-running-that-you-dont-see-anymore",
-        "summary": "\"He'll run over you, run through you, step on top of you,\" the Lions' head coach said of the Giants' running back.",
+        "title": "Report: Alex Singleton likely out until playoffs after ankle surgery",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-alex-singleton-likely-out-until-playoffs-after-ankle-surgery",
+        "summary": "Broncos linebacker Alex Singleton is likely to miss the rest of the regular season.",
         "source": "nbcsports.com",
-        "date": "Thu, 24 Dec 2026 05:21:16 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/16541a6/2147483647/strip/false/crop/3532x1987+0+184/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Fc9%2F74a4744a45e98b47325f2e9e8370%2F2310398648.jpg"
+        "date": "Thu, 24 Dec 2026 12:50:37 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/adf13dc/2147483647/strip/false/crop/4428x2491+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8c%2F16%2Ffe891f4e4dbc89d1cb589fb033ca%2F2310222188.jpg"
       },
       {
-        "title": "Josh Allen closing in on 6,000 career rushing yards",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-closing-in-on-6-000-career-rushing-yards",
-        "summary": "If Allen runs for 13 yards on Christmas in Denver, he'll have 6,000 yards in his career, counting both the regular season and the playoffs.",
+        "title": "Treylon Burks among Commanders ruled out for Saturday",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/treylon-burks-among-commanders-ruled-out-for-saturday",
+        "summary": "The Commanders will be missing wide receiver Treylon Burks for Saturday's game against the Vikings.",
         "source": "nbcsports.com",
-        "date": "Thu, 24 Dec 2026 04:11:57 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/e0a046a/2147483647/strip/false/crop/3883x2184+0+211/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffa%2Fa4%2F25c06c9f4de08c62018c235949d1%2F2311462076.jpg"
+        "date": "Thu, 24 Dec 2026 12:42:07 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/ffc3261/2147483647/strip/false/crop/7758x4364+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffd%2Fa3%2F25409d0f4734a4e44d66f3afdbe1%2F2311281682.jpg"
       },
       {
-        "title": "Jaxson Dart returns to practice field, but 2026 return remains a \"stretch\"",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxson-dart-returns-to-practice-field-but-2026-return-remains-a-stretch",
-        "summary": "Dart suffered a knee injury on September 21.",
+        "title": "NFLPA names Quinshon Judkins their Community MVP for Week 16",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nflpa-names-quinshon-judkins-their-community-mvp-for-week-16",
+        "summary": "The NFL Players Association announced on Thursday that Browns running back Quinshon Judkins has been named their Community MVP for Week 16.",
         "source": "nbcsports.com",
-        "date": "Thu, 24 Dec 2026 00:50:50 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/98d9473/2147483647/strip/false/crop/2594x1459+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F7e%2F19cdec6e4f6f81d3c1759acd6f52%2F2310235828.jpg"
+        "date": "Thu, 24 Dec 2026 11:23:16 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/de92adb/2147483647/strip/false/crop/8159x4589+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7a%2F54%2F3446c9b7442f9f36b0820ea49d61%2F2307239674.jpg"
       },
       {
-        "title": "Packers LB Ty'Ron Hopper got his teeth fixed, vows to wear mouthguard",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-lb-tyron-hopper-got-his-teeth-fixed-vows-to-wear-mouthguard",
-        "summary": "All Packers linebacker Ty'Ron Hopper wanted was his two front teeth.",
+        "title": "David Bailey limited with hamstring injury, Jets expect him to play Sunday",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-bailey-limited-with-hamstring-injury-jets-expect-him-to-play-sunday",
+        "summary": "Jets rookie linebacker David Bailey is dealing with a hamstring injury, but the team does not expect it to keep him from playing against the Patriots on Sunday.",
         "source": "nbcsports.com",
-        "date": "Wed, 23 Dec 2026 23:04:12 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/3d324e6/2147483647/strip/false/crop/7499x4218+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2F7d%2Ffe2732cf46d685163b1711fa0f18%2F2309543055.jpg"
+        "date": "Thu, 24 Dec 2026 10:57:20 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/66bb91f/2147483647/strip/false/crop/3000x1688+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffc%2F30%2F15a29bab49d2a172f64a940a76c8%2F2310963793.jpg"
       },
       {
-        "title": "Kelvin Sheppard: Jack Campbell has his eyes set on a certain goal",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kelvin-sheppard-jack-campbell-has-his-eyes-set-on-a-certain-goal",
-        "summary": "Mike Tirico, NBC's play-by-play announcer for Sunday Night Football, updated Jack Campbell's recovery during the Lions-Vikings game.",
+        "title": "PFT's Christmas Day and Week 16 2026 NFL picks",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-christmas-day-and-week-16-2026-nfl-picks",
+        "summary": "All games picked for five straight days of football.",
         "source": "nbcsports.com",
-        "date": "Wed, 23 Dec 2026 21:30:23 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/6766cc7/2147483647/strip/false/crop/4936x2777+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F32%2F3fc7f5d143b8b48682b981726379%2F2303992240.jpg"
+        "date": "Thu, 24 Dec 2026 10:55:52 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/699b108/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F55%2Fbe%2Fe680f47448fab033cdf7b0054d3d%2F2310936144.jpg"
       },
       {
-        "title": "PFT Live takes a break, but multiple episodes of PFTPM are coming",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pft-live-takes-a-break-but-multiple-episodes-of-pftpm-are-coming",
-        "summary": "The Christmas holiday has arrived.",
+        "title": "Bucky Irving deletes retirement post, says things are improving",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-deletes-retirement-post-says-things-are-improving",
+        "summary": "Buccaneers running back Bucky Irving may be moving toward a return to the team.",
         "source": "nbcsports.com",
-        "date": "Wed, 23 Dec 2026 21:21:35 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/139ce0d/2147483647/strip/false/crop/5668x3188+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2F3b%2Fe6196fc44670b300c54f53ac0979%2F2252820119.jpg"
+        "date": "Thu, 24 Dec 2026 10:47:30 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/72bd82f/2147483647/strip/false/crop/3999x2249+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F93%2Fa9%2Fda809c34439cadcbdb9b61c94916%2F2309342541.jpg"
       }
     ]
   }
