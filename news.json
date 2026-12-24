@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:22:46.828Z",
+  "updated": "2026-12-24T11:47:31.109Z",
   "feed": {
     "VR": [
       {
@@ -53,12 +53,12 @@
     ],
     "AI": [
       {
-        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-        "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
+        "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+        "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had…",
         "source": "theverge.com",
-        "date": "2026-12-23T11:07:21-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-24T05:50:37-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
       },
       {
-        "title": "Claude is refusing to do a ton of math now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-        "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
+        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught.",
         "source": "theverge.com",
-        "date": "2026-12-23T10:13:22-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-23T11:07:21-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg"
       },
       {
-        "title": "Friend’s AI pendant is now $999 per month",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-        "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to…",
+        "title": "Claude is refusing to do a ton of math now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
         "source": "theverge.com",
-        "date": "2026-12-23T09:03:21-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-23T10:13:22-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -103,20 +103,36 @@
     ],
     "NFL": [
       {
+        "title": "Dan Campbell: Cam Skattebo has a style of running that you don't see anymore",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-cam-skattebo-has-a-style-of-running-that-you-dont-see-anymore",
+        "summary": "\"He'll run over you, run through you, step on top of you,\" the Lions' head coach said of the Giants' running back.",
+        "source": "nbcsports.com",
+        "date": "Thu, 24 Dec 2026 05:21:16 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/16541a6/2147483647/strip/false/crop/3532x1987+0+184/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Fc9%2F74a4744a45e98b47325f2e9e8370%2F2310398648.jpg"
+      },
+      {
+        "title": "Josh Allen closing in on 6,000 career rushing yards",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-closing-in-on-6-000-career-rushing-yards",
+        "summary": "If Allen runs for 13 yards on Christmas in Denver, he'll have 6,000 yards in his career, counting both the regular season and the playoffs.",
+        "source": "nbcsports.com",
+        "date": "Thu, 24 Dec 2026 04:11:57 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/e0a046a/2147483647/strip/false/crop/3883x2184+0+211/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffa%2Fa4%2F25c06c9f4de08c62018c235949d1%2F2311462076.jpg"
+      },
+      {
+        "title": "Jaxson Dart returns to practice field, but 2026 return remains a \"stretch\"",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxson-dart-returns-to-practice-field-but-2026-return-remains-a-stretch",
+        "summary": "Dart suffered a knee injury on September 21.",
+        "source": "nbcsports.com",
+        "date": "Thu, 24 Dec 2026 00:50:50 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/98d9473/2147483647/strip/false/crop/2594x1459+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F7e%2F19cdec6e4f6f81d3c1759acd6f52%2F2310235828.jpg"
+      },
+      {
         "title": "Packers LB Ty'Ron Hopper got his teeth fixed, vows to wear mouthguard",
         "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-lb-tyron-hopper-got-his-teeth-fixed-vows-to-wear-mouthguard",
         "summary": "All Packers linebacker Ty'Ron Hopper wanted was his two front teeth.",
         "source": "nbcsports.com",
         "date": "Wed, 23 Dec 2026 23:04:12 -0500",
         "image": "https://nbcsports.brightspotcdn.com/dims4/default/3d324e6/2147483647/strip/false/crop/7499x4218+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2F7d%2Ffe2732cf46d685163b1711fa0f18%2F2309543055.jpg"
-      },
-      {
-        "title": "Give Purdy the MVP award, and give Brad Idzik a head coaching job",
-        "url": "https://www.espn.com/nfl/story/_/id/50849837/week-16-seven-things-solak-thinks-mvp-purdy-broncos-steelers",
-        "summary": "Let's kick off Week 16 with takes on Brock Purdy's MVP case, the Broncos' late-game heroics, Mike McCarthy's latest snafu and the No. 1 pick race.",
-        "source": "espn.com",
-        "date": "Wed, 23 Dec 2026 22:59:12 EST",
-        "image": ""
       },
       {
         "title": "Kelvin Sheppard: Jack Campbell has his eyes set on a certain goal",
@@ -127,28 +143,12 @@
         "image": "https://nbcsports.brightspotcdn.com/dims4/default/6766cc7/2147483647/strip/false/crop/4936x2777+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F45%2F32%2F3fc7f5d143b8b48682b981726379%2F2303992240.jpg"
       },
       {
-        "title": "Rams rule star WR Adams out for Christmas showdown vs. Seahawks",
-        "url": "https://www.espn.com/nfl/story/_/id/50869338/rams-rule-davante-adams-game-vs-seahawks",
-        "summary": "Rams wide receiver Davante Adams will not be activated from injured reserve this week, sidelining him for Friday's game against the Seahawks.",
-        "source": "espn.com",
-        "date": "Wed, 23 Dec 2026 21:18:57 EST",
-        "image": ""
-      },
-      {
         "title": "PFT Live takes a break, but multiple episodes of PFTPM are coming",
         "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pft-live-takes-a-break-but-multiple-episodes-of-pftpm-are-coming",
         "summary": "The Christmas holiday has arrived.",
         "source": "nbcsports.com",
         "date": "Wed, 23 Dec 2026 21:21:35 -0500",
         "image": "https://nbcsports.brightspotcdn.com/dims4/default/139ce0d/2147483647/strip/false/crop/5668x3188+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2F3b%2Fe6196fc44670b300c54f53ac0979%2F2252820119.jpg"
-      },
-      {
-        "title": "Eagles place Saquon on IR, ending RB's injury-plagued season",
-        "url": "https://www.espn.com/nfl/story/_/id/50868781/sources-eagles-put-saquon-barkley-season-ending-ir",
-        "summary": "The Eagles placed Saquon Barkley on IR, bringing the star RB's injury-plagued season to an end.",
-        "source": "espn.com",
-        "date": "Wed, 23 Dec 2026 21:18:57 EST",
-        "image": ""
       }
     ]
   }
