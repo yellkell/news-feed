@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-25T16:52:06.880Z",
+  "updated": "2026-12-25T21:46:44.592Z",
   "feed": {
     "VR": [
+      {
+        "title": "Dungeons of Eternity finally lets you take Nova into battle, and the wolf can even revive you on solo VR runs",
+        "url": "https://mixed-news.com/en/dungeons-of-eternity-frostbound-nova-wolf-vr-revive/",
+        "summary": "“Will Nova ever come with us into the dungeons?” Othergate says that’s one of the questions it hears most often from Dungeons of Eternity players.",
+        "source": "mixed-news.com",
+        "date": "Fri, 25 Dec 2026 21:15:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/2ef1ae8510526ea2047dedfce405582805e51766.png"
+      },
       {
         "title": "Experience The Home Alone House In VR For Free This Christmas",
         "url": "https://www.uploadvr.com/experience-the-home-alone-house-in-vr-for-free-this-christmas/",
@@ -9,14 +17,6 @@
         "source": "uploadvr.com",
         "date": "Fri, 25 Dec 2026 01:51:36 -0800",
         "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/Screenshot-2026-12-23-110457.png"
-      },
-      {
-        "title": "Dream Hackers VR will let you hit twice as hard if you’re willing to take twice as much in return",
-        "url": "https://mixed-news.com/en/dream-hackers-vr-potions-double-damage-curse-steam-demo/",
-        "summary": "A potion that doubles your damage sounds like an easy choice in a VR shooter.",
-        "source": "mixed-news.com",
-        "date": "Thu, 24 Dec 2026 04:03:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_2e8ef295ff39974f37cadfbfbf6cf9dc05e3aed0.1920x1080.jpg"
       },
       {
         "title": "Meta Brings Photorealistic ‘Hologram’ Avatars to Ray-Ban Display Video Calls",
@@ -27,12 +27,12 @@
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/meta-holograms.jpg?resize=1920%2C1080&quality=89&ssl=1"
       },
       {
-        "title": "New VR trucking game lets four friends squeeze into one cab and take turns driving a rented lorry",
-        "url": "https://mixed-news.com/en/unstruck-steam-vr-four-friends-shared-truck-career/",
-        "summary": "You could spend an evening playing a new VR truck driving game with three friends and never once get behind the wheel.",
+        "title": "A dad rebuilt the Home Alone house in VR after his daughter named her dollhouse after Kevin, and you can explore all four floors for free",
+        "url": "https://mixed-news.com/en/home-alone-house-vr-lonely-house-xr-quest-vision-pro/",
+        "summary": "You know the bit in Home Alone where Kevin rides a sled down the stairs and shoots out through the front door?",
         "source": "mixed-news.com",
-        "date": "Thu, 24 Dec 2026 02:37:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_d7b621f39515374d002dea3895f9816da8e6f3a4.1920x1080.jpg"
+        "date": "Fri, 25 Dec 2026 19:56:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2025/04/Meta-Quest-3S-Man-Playing-Living-Room.jpg"
       },
       {
         "title": "Ancient Dungeon VR Releases Its Biggest Free Update Yet",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "Packers DT Warren Brinson active for first time this season, will play vs. Bears",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-dt-warren-brinson-active-for-first-time-this-season-will-play-vs-bears",
-        "summary": "For the first time this season, Packers defensive tackle Warren Brinson is ready to play.",
+        "title": "Patriots list Tommy DeVito, Rhamondre Stevenson as questionable",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-list-tommy-devito-rhamondre-stevenson-as-questionable",
+        "summary": "Patriots quarterback Tommy DeVito will carry a questionable designation into Sunday's game against the Jets.",
         "source": "nbcsports.com",
-        "date": "Fri, 25 Dec 2026 11:44:05 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/be598c3/2147483647/strip/false/crop/8640x4860+0+450/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F10%2F3e%2F7068f3b74805b673ca3b2eed5cd4%2F2248437433.jpg"
+        "date": "Fri, 25 Dec 2026 16:42:59 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/8ffaab4/2147483647/strip/false/crop/7644x4300+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1c%2Fa6%2Fde93a09d477886e86fe2cee99c05%2F2311296377.jpg"
       },
       {
-        "title": "Buyout complicates potential coaching change in Pittsburgh",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buyout-complicates-potential-coaching-change-in-pittsburgh",
-        "summary": "For the first time in the modern era of the NFL, the Steelers face the prospect of owing a coach millions.",
+        "title": "Lions clinch playoff berth due to Packers loss",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-clinch-playoff-berth-due-to-packers-loss",
+        "summary": "The Lions will take the field on Monday night knowing that they will be in the postseason.",
         "source": "nbcsports.com",
-        "date": "Fri, 25 Dec 2026 10:56:08 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/bc14f63/2147483647/strip/false/crop/6159x3464+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2F4d%2Ff0a729044365bf837e30b3c2a948%2F2311124811.jpg"
+        "date": "Fri, 25 Dec 2026 16:33:26 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/8cff48c/2147483647/strip/false/crop/4146x2332+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F01%2Fe7%2Fde85f1364d3bba528a2321a9513f%2F2310259863.jpg"
       },
       {
-        "title": "Source: Seahawks currently plan to start RB Joe Mixon vs. Rams",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/source-seahawks-currently-plan-to-start-rb-joe-mixon-vs-rams",
-        "summary": "Running back Joe Mixon has 113 career starts, including the postseason.",
+        "title": "Mike Evans, Deebo Samuel ruled out for Sunday",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-ruled-out-for-sunday",
+        "summary": "The 49ers will be without both wideouts against the Chiefs",
         "source": "nbcsports.com",
-        "date": "Fri, 25 Dec 2026 09:18:23 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/40642c0/2147483647/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fhdliveextra-a.akamaihd.net%2FHD%2Fimage_sports%2FNBCU_Sports_Group_-_nbcsports%2F490%2F155%2Fnbc_pft_seahawksdefense_261223.jpg"
+        "date": "Fri, 25 Dec 2026 16:16:27 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/8119503/2147483647/strip/false/crop/4500x2531+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2Fdd%2Fc568c0e947338b3957dc9c7ffaa3%2F2298816044.jpg"
       },
       {
-        "title": "Dillon Thieneman returns, six days after concussion that sparked fencing posture",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dillon-thieneman-returns-six-days-after-concussion-that-sparked-fencing-posture",
-        "summary": "After Eagles quarterback Jalen Hurts was diagnosed with blood clots in his lungs following a trip to London with a blood clot in his leg, a game in London with a blood clot in his…",
+        "title": "Bears remain in control of the NFC North with Christmas Day win over Packers",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-remain-in-control-of-the-nfc-north-with-christmas-day-win-over-packers",
+        "summary": "In a hard-fought game in Chicago, the Bears beat their rivals to stay on top of the division with two games to go.",
         "source": "nbcsports.com",
-        "date": "Fri, 25 Dec 2026 08:37:54 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/a884eef/2147483647/strip/false/crop/6000x3375+0+625/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F53%2F8890cf8443eb8b39ed51b04f1726%2F2026-12-20t024236z-1252528970-mt1usatoday30631114-rtrmadp-3-nfl-chicago-bears-at-buffalo-bills.jpg"
+        "date": "Fri, 25 Dec 2026 16:10:32 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/8378f5d/2147483647/strip/false/crop/7252x4079+0+378/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdc%2F76%2F1febc58c41d0a44aea070a434b99%2F2310745305.jpg"
       },
       {
-        "title": "After Texans' first win over Eagles, Vikings are the last team Houston hasn't beaten",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-texans-first-win-over-eagles-vikings-are-the-last-team-houston-hasnt-beaten",
-        "summary": "On Thursday night, the Texans beat the Eagles for the first time ever, ending an 0-6 streak since entering the NFL in 2002.",
+        "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+        "summary": "The Bears have clinched a playoff berth by beating the Packers, and the other two Christmas Day NFL games have major playoff implications for both teams as well.",
         "source": "nbcsports.com",
-        "date": "Fri, 25 Dec 2026 08:06:41 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/21e3e5f/2147483647/strip/false/crop/5194x2922+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffa%2F20%2Fee7b027c41ce821c079cd50d1948%2F2311598245.jpg"
+        "date": "Fri, 25 Dec 2026 16:00:00 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/33fb91b/2147483647/strip/false/crop/5229x2941+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F6e%2F100684124c9d917aacff2698813f%2F2300390632.jpg"
       },
       {
-        "title": "Joe Mixon is on track to play for first time since January 2025",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-mixon-is-on-track-to-play-for-first-time-since-january-2025",
-        "summary": "Running back Joe Mixon last played in an NFL game nearly two years ago.",
+        "title": "Kyle Monangai injured when Zaire Franklin twists his leg after the play was over",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-monangai-injured-when-zaire-franklin-twists-his-leg-after-the-play-was-over",
+        "summary": "The Bears were furious at the Packers' linebacker after the play.",
         "source": "nbcsports.com",
-        "date": "Fri, 25 Dec 2026 07:48:13 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/d016a53/2147483647/strip/false/crop/4419x2486+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F49%2Faf%2F69a363f247ddaf0c759e12f10d23%2F2025-01-19t001925z-1959582619-mt1usatoday25221497-rtrmadp-3-nfl-afc-divisional-round-houston-texans-at-kansas-city-chiefs.jpg"
+        "date": "Fri, 25 Dec 2026 15:59:59 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/bcbf817/2147483647/strip/false/crop/7762x4366+0+404/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa5%2F9b%2Fc2091d7747c1924ce7af8ad70b34%2F2310744032.jpg"
       }
     ]
   }
