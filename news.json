@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-26T22:48:16.138Z",
+  "updated": "2026-12-27T02:09:01.022Z",
   "feed": {
     "VR": [
+      {
+        "title": "A new VR flight game lets you fly an F-2 over Mount Fuji with an Xbox controller and no cockpit checklist",
+        "url": "https://mixed-news.com/en/f2-missions-case-one-vr-flight-game-japan-quest-ps-vr2/",
+        "summary": "You can take an F-2 fighter over Mount Fuji in VR without learning which switch starts the engine.",
+        "source": "mixed-news.com",
+        "date": "Sun, 27 Dec 2026 00:56:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_ca120e8ead50c2cced8409238bc0c8e4f00306ac.1920x1080.jpg"
+      },
       {
         "title": "10 VR Games We Always Come Back To",
         "url": "https://www.uploadvr.com/10-vr-games-we-always-come-back-to/",
@@ -19,12 +27,12 @@
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/quest-3s-lifestyle-2.jpg?resize=1920%2C1080&quality=89&ssl=1"
       },
       {
-        "title": "A new VR camping game lets you toast marshmallows, play guitar and retreat to your tent when you’ve had enough",
-        "url": "https://mixed-news.com/en/campfire-simulator-vr-quest-pc-camping-steam/",
-        "summary": "There’s a point in a lot of survival games when I’d happily leave the next objective until morning and spend a bit longer by the fire.",
+        "title": "Ancient Dungeon can now rebuild a broken floor so most players stuck without a boss room can finish their run",
+        "url": "https://mixed-news.com/en/ancient-dungeon-vr-boss-room-fix-stuck-saves-co-op/",
+        "summary": "There’s a particularly cruel way to lose a run in Ancient Dungeon VR.",
         "source": "mixed-news.com",
-        "date": "Sat, 26 Dec 2026 06:27:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_38f2dfd6b2719a9eb741f92d9b74ca5394686320.1920x1080.jpg"
+        "date": "Sat, 26 Dec 2026 23:42:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_39716d20be52ae849559924cd62b61e607c54b34.1920x1080-1.jpg"
       },
       {
         "title": "The First $100 You Should Spend on Meta Quest Games",
@@ -33,14 +41,6 @@
         "source": "roadtovr.com",
         "date": "Sat, 26 Dec 2026 09:20:00 +0000",
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/quest-3s-lifestyle-3.jpg?resize=1920%2C1080&quality=89&ssl=1"
-      },
-      {
-        "title": "OpenAI turned a dinosaur into a machine without starting the scene over, and you can follow every edit",
-        "url": "https://mixed-news.com/en/openai-gpt-ada-animation-editable-scenes-dinosaur-manta-express/",
-        "summary": "The first request sounds like a routine note from an animation director.",
-        "source": "mixed-news.com",
-        "date": "Sat, 26 Dec 2026 05:09:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/animating-worlds-social.jpg"
       },
       {
         "title": "Experience The Home Alone House In VR For Free This Christmas",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "Falcons elevate Daniel Jones from the practice squad, and he will start Sunday",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-elevate-daniel-jones-from-the-practice-squad-and-he-will-start-sunday",
-        "summary": "The Falcons elevated quarterback Daniel Jones and wide receiver Antwane Wells Jr. for Sunday's game against the Buccaneers.",
+        "title": "Justin Jefferson becomes second player ever to have 1,000 yards in each of his first seven seasons",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-becomes-second-player-ever-to-have-1-000-yards-in-each-of-his-first-seven-seasons",
+        "summary": "Vikings wideout Justin Jefferson has reached another career milestone.",
         "source": "nbcsports.com",
-        "date": "Sat, 26 Dec 2026 17:30:48 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/756c669/2147483647/strip/false/crop/7499x4218+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1f%2F92%2Fb3dc97d546e2afe0122c36872954%2F2311281661.jpg"
+        "date": "Sat, 26 Dec 2026 20:58:14 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/213b46e/2147483647/strip/false/crop/5562x3129+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa6%2F40%2Febe1ae8041ef9001272ab71d4e5e%2F2310847013.jpg"
       },
       {
-        "title": "Colts answer Bengals with a TD of their own, but trail 7-6",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-answer-bengals-with-a-td-of-their-own-but-trail-7-6",
-        "summary": "There could be a shootout brewing in Indianapolis.",
+        "title": "NFL claims there was no \"clear and obvious\" evidence seen to overturn Pat Bryant II fumble",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-claims-there-was-no-clear-and-obvious-evidence-seen-to-overturn-pat-bryant-ii-fumble",
+        "summary": "When it comes to officiating, the NFL's current approach to transparency is, in most cases, to state the obvious.",
         "source": "nbcsports.com",
-        "date": "Sat, 26 Dec 2026 16:56:48 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/f6187d1/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2F29%2F766c1fa84558bc307ef51deb685f%2F2311825925.jpg"
+        "date": "Sat, 26 Dec 2026 20:53:45 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9c82829/2147483647/strip/false/crop/3204x1802+0+167/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7c%2Fa0%2F37b6b3104c1a829ea447ed334a28%2F2026-12-25t224811z-1973339540-mt1usatoday30661950-rtrmadp-3-nfl-buffalo-bills-at-denver-broncos.jpg"
       },
       {
-        "title": "Giants rule out CBs Deonte Banks, Paulson Adebo",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-rule-out-cbs-deonte-banks-paulson-adebo",
-        "summary": "The Giants are going to be very thin at cornerback against the Lions on Monday night.",
+        "title": "Kirk Cousins puts in QB sneak for 1-yard touchdown, Vikings up 7-0",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-puts-in-qb-sneak-for-1-yard-touchdown-vikings-up-7-0",
+        "summary": "The Vikings can clinch a playoff berth with a victory over the Commanders.",
         "source": "nbcsports.com",
-        "date": "Sat, 26 Dec 2026 16:44:01 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9680e0c/2147483647/strip/false/crop/4376x2462+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc3%2F05%2Fcebfa1cd4bfd802bfdd1bc060876%2F2310952762.jpg"
+        "date": "Sat, 26 Dec 2026 20:24:02 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/b8272bb/2147483647/strip/false/crop/5601x3151+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fa3%2F6d88b3b14dd992062d090825039e%2F2310839908.jpg"
       },
       {
-        "title": "Bengals strike quickly, lead Colts 7-0",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-strike-quickly-lead-colts-7-0",
-        "summary": "The Bengals don't have running back Chase Brown in the lineup in Indianapolis on Saturday afternoon, but they didn't miss him on their first offensive possession.",
+        "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+        "summary": "The Bengals remained in first place in the AFC North with their win over the Colts on Saturday..",
         "source": "nbcsports.com",
-        "date": "Sat, 26 Dec 2026 16:42:13 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/07607be/2147483647/strip/false/crop/4636x2608+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fca%2Ff0%2F4f467ead47ca8dd590842d8eb636%2F2311825040.jpg"
+        "date": "Sat, 26 Dec 2026 19:50:00 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/33fb91b/2147483647/strip/false/crop/5229x2941+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F6e%2F100684124c9d917aacff2698813f%2F2300390632.jpg"
       },
       {
-        "title": "Lions list Amon-Ra St. Brown as questionable for Monday night",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-amon-ra-st-brown-as-questionable-for-monday-night",
-        "summary": "St. Brown is trying to play through a broken rib.",
+        "title": "Bengals rout Colts 41-23, take another step toward AFC North title",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-rout-colts-41-23-take-another-step-toward-afc-north-title",
+        "summary": "Joe Burrow threw four touchdowns while Anthony Richardson had five turnovers.",
         "source": "nbcsports.com",
-        "date": "Sat, 26 Dec 2026 16:32:26 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/bdfc9e8/2147483647/strip/false/crop/4971x2796+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F88%2Ffb%2F8c16a1c74c71947391cf1e289cda%2F2310952094.jpg"
+        "date": "Sat, 26 Dec 2026 19:36:26 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/d9af710/2147483647/strip/false/crop/7200x4050+0+375/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F55%2Feb%2F762f5d014afc9dffd6d90e6a8320%2F2310840043.jpg"
       },
       {
-        "title": "49ers don't activate Isaac Guerendo for Sunday's game",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-dont-activate-isaac-guerendo-for-sundays-game",
-        "summary": "Running back Isaac Guerendo returned to 49ers practice this week, but he will not make his return to game action in Sunday's game against the Chiefs.",
+        "title": "Anthony Richardson returns, but Colts still trail 34-16",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-returns-but-colts-still-trail-34-16",
+        "summary": "It looked like Colts quarterback Anthony Richardson was done for the day when he went to the locker room with an apparent left elbow injury late in the third quarter, but he has…",
         "source": "nbcsports.com",
-        "date": "Sat, 26 Dec 2026 15:29:32 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/a12f693/2147483647/strip/false/crop/8146x4582+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1b%2F4c%2Fddc9aa4e4441bbebc49a456bdffe%2F2249590269.jpg"
+        "date": "Sat, 26 Dec 2026 19:09:39 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/60dd15e/2147483647/strip/false/crop/3000x1688+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd6%2F51%2F2214ac784057af8131897a7f56b1%2F2311834174.jpg"
       }
     ]
   }
