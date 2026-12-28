@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-28T04:05:31.804Z",
+  "updated": "2026-12-28T12:59:08.613Z",
   "feed": {
     "VR": [
+      {
+        "title": "Bigscreen Now Selling SteamVR Base Stations for Consumers and Enterprise",
+        "url": "https://roadtovr.com/bigscreen-steamvr-base-stations-sales-begin/",
+        "summary": "Bigscreen is now selling HTC-manufactured SteamVR base stations, making it one of the largest retailers outside off HTC to do so.",
+        "source": "roadtovr.com",
+        "date": "Mon, 28 Dec 2026 11:13:03 +0000",
+        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2019/04/steamvr-tracking-base-station-2.0-2.jpg?resize=1779%2C1001&quality=89&ssl=1"
+      },
       {
         "title": "Two VR players share one ogre in this co-op puzzle game, and you each get just one arm and one leg",
         "url": "https://mixed-news.com/en/its-all-ogre-vr-two-players-one-body-co-op-puzzles/",
@@ -19,14 +27,6 @@
         "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/gamesWeComeBackToi.png"
       },
       {
-        "title": "25 Free Games & Apps Quest 3S Owners Should Download First",
-        "url": "https://roadtovr.com/games-quest-2-download-first/",
-        "summary": "Not ready to plonk down your first $100 on Quest games? Thankfully there’s an impressive number of free games, experiences, apps, and social VR platforms to keep you playing before…",
-        "source": "roadtovr.com",
-        "date": "Sat, 26 Dec 2026 09:30:00 +0000",
-        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/quest-3s-lifestyle-2.jpg?resize=1920%2C1080&quality=89&ssl=1"
-      },
-      {
         "title": "Swedish lawn game ‘Viking chess’ comes to Steam Frame, and toppling the king too soon costs you the match",
         "url": "https://mixed-news.com/en/kubb-viking-chess-steam-frame-vr-lawn-game/",
         "summary": "If you’ve ever played Kubb at a picnic, you’ll know the temptation of that big wooden target in the middle of the pitch.",
@@ -35,12 +35,12 @@
         "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_d1e0f027fd49586fe756ada19127f39fcdb13edb.1920x1080.jpg"
       },
       {
-        "title": "The First $100 You Should Spend on Meta Quest Games",
-        "url": "https://roadtovr.com/top-oculus-quest-games-100/",
-        "summary": "Sneaking suspicion there’s a Quest 3 or Quest 3S in your near, possibly Holiday-flavored future?",
+        "title": "25 Free Games & Apps Quest 3S Owners Should Download First",
+        "url": "https://roadtovr.com/games-quest-2-download-first/",
+        "summary": "Not ready to plonk down your first $100 on Quest games? Thankfully there’s an impressive number of free games, experiences, apps, and social VR platforms to keep you playing before…",
         "source": "roadtovr.com",
-        "date": "Sat, 26 Dec 2026 09:20:00 +0000",
-        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/quest-3s-lifestyle-3.jpg?resize=1920%2C1080&quality=89&ssl=1"
+        "date": "Sat, 26 Dec 2026 09:30:00 +0000",
+        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/quest-3s-lifestyle-2.jpg?resize=1920%2C1080&quality=89&ssl=1"
       },
       {
         "title": "Experience The Home Alone House In VR For Free This Christmas",
@@ -53,12 +53,12 @@
     ],
     "AI": [
       {
-        "title": "Jensen Huang and the dark side of the founder myth",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
+        "title": "The year AI broke our faith in the written world",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have.",
         "source": "theverge.com",
-        "date": "2026-12-25T07:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-28T07:30:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
       },
       {
-        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+        "title": "The AI race to where?",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+        "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
         "source": "theverge.com",
-        "date": "2026-12-24T13:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-28T07:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg"
       },
       {
-        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-        "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they…",
+        "title": "Jensen Huang and the dark side of the founder myth",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
         "source": "theverge.com",
-        "date": "2026-12-24T08:08:03-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-25T07:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "Cowboys take first lead at 24-20",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-take-first-lead-at-24-20",
-        "summary": "The Cowboys have their first lead of the night.",
+        "title": "Andy Reid: We played lights-out defense against a very good offense",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-we-played-lights-out-defense-against-a-very-good-offense",
+        "summary": "The Chiefs defense broke down late in their Week 15 loss to the Patriots, but there was no repeat of that against the 49ers on Sunday.",
         "source": "nbcsports.com",
-        "date": "Sun, 27 Dec 2026 22:27:44 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/41e9a31/2147483647/strip/false/crop/5531x3111+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fec%2F1e%2F398464474903a6a2cfb812204ac5%2F2310955598.jpg"
+        "date": "Mon, 28 Dec 2026 07:51:41 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/ac01da2/2147483647/strip/false/crop/2975x1673+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2F52%2Fa2cc3e1a4596bbcafa48503dc12b%2F2310940396.jpg"
       },
       {
-        "title": "Sunday Night Football: Jaguars lead Cowboys 20-17 at halftime",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jaguars-lead-cowboys-20-17-at-halftime",
-        "summary": "The Jaguars led 14-0 before the Cowboys made it a game.",
+        "title": "Jets RB Braelon Allen: We kept receipts from last year with Patriots",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-rb-braelon-allen-we-kept-receipts-from-last-year-with-patriots",
+        "summary": "The outcome of Sunday's game between the Jets and Patriots was already settled in the fourth quarter when the Jets lined up for a punt on fourth-and-1 from the 37-yard-line.",
         "source": "nbcsports.com",
-        "date": "Sun, 27 Dec 2026 22:02:52 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/25306bc/2147483647/strip/false/crop/7502x4220+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2d%2Feb%2F8282e7b740a4a39e8e7bea0df776%2F2311943076.jpg"
+        "date": "Mon, 28 Dec 2026 07:38:47 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/f65d382/2147483647/strip/false/crop/5606x3153+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Fb2%2Fca33aea74245b1708a4043c856a3%2F2310926247.jpg"
       },
       {
-        "title": "George Pickens' TD pulls Cowboys within 14-10 of Jaguars",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-td-pulls-cowboys-within-14-10-of-jaguars",
-        "summary": "The Cowboys fell behind the Jaguars 14-0.",
+        "title": "Since missing a 70-yard attempt in Week 3, Cam Little has made 30 consecutive field goals",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/since-missing-a-70-yard-attempt-in-week-3-cam-little-has-made-30-consecutive-field-goals",
+        "summary": "In Week 3, Jaguars coach Liam Coen sent kicker Cam Little onto the field to attempt a 70-yard field goal.",
         "source": "nbcsports.com",
-        "date": "Sun, 27 Dec 2026 21:34:16 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/f3060fd/2147483647/strip/false/crop/8181x4602+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc5%2F2c%2F58ae8d5f45f1ac69a94e64330cac%2F2310940428.jpg"
+        "date": "Mon, 28 Dec 2026 07:20:43 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/583ad58/2147483647/strip/false/crop/5873x3304+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff7%2F2b%2F319f5e464de7a64ec3d7144ae71f%2F2310955225.jpg"
       },
       {
-        "title": "Todd Monken: We have to play better around Shedeur Sanders, and he has to play better",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-we-have-to-play-better-around-shedeur-sanders-and-he-has-to-play-better",
-        "summary": "After beginning Week 16 as the AFC's No. 8 seed, the Browns had an opportunity to move up to No. 6 with a victory over the Ravens.",
+        "title": "Kyle Shanahan defends decision not to try to score before halftime",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-defends-decision-not-to-try-to-score-before-halftime",
+        "summary": "With 1:25 remaining in the second quarter on Sunday, the 49ers' defense stopped the Chiefs' offense on a third down, and the Chiefs sent in the punt team.",
         "source": "nbcsports.com",
-        "date": "Sun, 27 Dec 2026 21:28:56 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9797c45/2147483647/strip/false/crop/6314x3552+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F72%2F428fe6174728bafd44316ab5b31b%2F2311922172.jpg"
+        "date": "Mon, 28 Dec 2026 06:44:48 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/df69332/2147483647/strip/false/crop/5408x3042+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4e%2Faa%2F525396b74de8be2d6efbc48e8db3%2F2311605991.jpg"
       },
       {
-        "title": "Travis Kelce will be getting a fine for flashing a middle finger at Nick Bosa",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-kelce-will-be-getting-a-fine-for-flashing-a-middle-finger-at-nick-bosa",
-        "summary": "Chiefs tight end Travis Kelce and 49ers defensive end Nick Bosa were all smiles after Kansas City's win over San Francisco.",
+        "title": "Jerry Jones: Fans who think I should get a big-name coach might have a great idea",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-fans-who-think-i-should-get-a-big-name-coach-might-have-a-great-idea",
+        "summary": "Jones didn't dismiss the possibility that he should go after a big-time head coach, the way he did when he hired Bill Parcells.",
         "source": "nbcsports.com",
-        "date": "Sun, 27 Dec 2026 21:21:46 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/7b9ec19/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9a%2F5d%2F90e8984243e49446030e4905b840%2F2311938321.jpg"
+        "date": "Mon, 28 Dec 2026 05:01:54 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/04266d0/2147483647/strip/false/crop/4732x2662+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffd%2F01%2F0ed15e644514982d1c641a650ae7%2F2311940817.jpg"
       },
       {
-        "title": "Cowboys CB Shavon Revel carted with left ankle injury",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-cb-shavon-revel-carted-with-left-ankle-injury",
-        "summary": "Cowboys cornerback Shavon Revel was carted off in the second quarter with a serious lower leg injury.",
+        "title": "Brian Schottenheimer says CeeDee Lamb has a concussion, Jerry Jones says he's \"fine\"",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-says-ceedee-lamb-has-a-concussion-jerry-jones-says-hes-fine",
+        "summary": "Lamb went down hard trying to catch a pass in the end zone late in Sunday night's loss.",
         "source": "nbcsports.com",
-        "date": "Sun, 27 Dec 2026 21:16:52 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/1109590/2147483647/strip/false/crop/8256x4644+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F93%2F3c%2F002ff4df44b4a2278b28b022a3b5%2F2025-08-16t224641z-1385005776-mt1usatoday26863684-rtrmadp-3-nfl-baltimore-ravens-at-dallas-cowboys.jpg"
+        "date": "Mon, 28 Dec 2026 04:09:46 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/97395ba/2147483647/strip/false/crop/4709x2649+0+246/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fce%2F1c%2F4085ab704987a1a34c49b36bed55%2F2311962530.jpg"
       }
     ]
   }
