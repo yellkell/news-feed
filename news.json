@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-28T12:59:08.613Z",
+  "updated": "2026-12-28T23:14:32.422Z",
   "feed": {
     "VR": [
       {
-        "title": "Bigscreen Now Selling SteamVR Base Stations for Consumers and Enterprise",
-        "url": "https://roadtovr.com/bigscreen-steamvr-base-stations-sales-begin/",
-        "summary": "Bigscreen is now selling HTC-manufactured SteamVR base stations, making it one of the largest retailers outside off HTC to do so.",
+        "title": "30 VR Games We’re Looking Forward to in 2027",
+        "url": "https://roadtovr.com/vr-games-releasing-2027-quest-steamvr-psvr-2/",
+        "summary": "2027 is shaping up to be a pretty promising year for VR gaming, with loads of games to look forward to all throughout the year and beyond.",
         "source": "roadtovr.com",
-        "date": "Mon, 28 Dec 2026 11:13:03 +0000",
-        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2019/04/steamvr-tracking-base-station-2.0-2.jpg?resize=1779%2C1001&quality=89&ssl=1"
+        "date": "Mon, 28 Dec 2026 16:30:59 +0000",
+        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/quest-3s-lifestyle-20-edited-1.jpg?resize=1620%2C1080&quality=89&ssl=1"
       },
       {
         "title": "Two VR players share one ogre in this co-op puzzle game, and you each get just one arm and one leg",
@@ -27,20 +27,20 @@
         "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/gamesWeComeBackToi.png"
       },
       {
+        "title": "Bigscreen Now Selling SteamVR Base Stations for Consumers and Enterprise",
+        "url": "https://roadtovr.com/bigscreen-steamvr-base-stations-sales-begin/",
+        "summary": "Bigscreen is now selling HTC-manufactured SteamVR base stations, making it one of the largest retailers outside of HTC to do so.",
+        "source": "roadtovr.com",
+        "date": "Mon, 28 Dec 2026 11:13:03 +0000",
+        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2019/04/steamvr-tracking-base-station-2.0-2.jpg?resize=1779%2C1001&quality=89&ssl=1"
+      },
+      {
         "title": "Swedish lawn game ‘Viking chess’ comes to Steam Frame, and toppling the king too soon costs you the match",
         "url": "https://mixed-news.com/en/kubb-viking-chess-steam-frame-vr-lawn-game/",
         "summary": "If you’ve ever played Kubb at a picnic, you’ll know the temptation of that big wooden target in the middle of the pitch.",
         "source": "mixed-news.com",
         "date": "Sun, 27 Dec 2026 09:52:00 +0000",
         "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_d1e0f027fd49586fe756ada19127f39fcdb13edb.1920x1080.jpg"
-      },
-      {
-        "title": "25 Free Games & Apps Quest 3S Owners Should Download First",
-        "url": "https://roadtovr.com/games-quest-2-download-first/",
-        "summary": "Not ready to plonk down your first $100 on Quest games? Thankfully there’s an impressive number of free games, experiences, apps, and social VR platforms to keep you playing before…",
-        "source": "roadtovr.com",
-        "date": "Sat, 26 Dec 2026 09:30:00 +0000",
-        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/04/quest-3s-lifestyle-2.jpg?resize=1920%2C1080&quality=89&ssl=1"
       },
       {
         "title": "Experience The Home Alone House In VR For Free This Christmas",
@@ -53,12 +53,28 @@
     ],
     "AI": [
       {
-        "title": "The year AI broke our faith in the written world",
-        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-        "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have.",
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC.",
         "source": "theverge.com",
-        "date": "2026-12-28T07:30:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-28T10:13:10-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+      },
+      {
+        "title": "2026 was the year that AI changed security forever",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "source": "arstechnica.com",
+        "date": "Mon, 28 Dec 2026 13:00:38 +0000",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
+      },
+      {
+        "title": "I’m ready to hand my inbox over to AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed…",
+        "source": "theverge.com",
+        "date": "2026-12-28T08:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -69,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
       },
       {
-        "title": "The AI race to where?",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-        "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
+        "title": "The year AI broke our faith in the written world",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have.",
         "source": "theverge.com",
-        "date": "2026-12-28T07:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-28T07:30:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -83,72 +99,56 @@
         "source": "arstechnica.com",
         "date": "Fri, 18 Dec 2026 17:23:52 +0000",
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/data-theft-online-1152x648.jpg"
-      },
-      {
-        "title": "Jensen Huang and the dark side of the founder myth",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-        "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
-        "source": "theverge.com",
-        "date": "2026-12-25T07:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
-      },
-      {
-        "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-        "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-        "summary": "The NemesIIS fallout is still very much in play.",
-        "source": "arstechnica.com",
-        "date": "Mon, 14 Dec 2026 21:38:06 +0000",
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
       }
     ],
     "NFL": [
       {
-        "title": "Andy Reid: We played lights-out defense against a very good offense",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-we-played-lights-out-defense-against-a-very-good-offense",
-        "summary": "The Chiefs defense broke down late in their Week 15 loss to the Patriots, but there was no repeat of that against the 49ers on Sunday.",
+        "title": "Mike Vrabel on Patriots' effort at Jets: \"We played like dog sh-t\"",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-on-patriots-effort-at-jets-we-played-like-dog-sh-t",
+        "summary": "Lost in the conversation regarding whether and when Patriots quarterback Drake Maye will return to the lineup is the question of what in the hell happened to the Patriots against…",
         "source": "nbcsports.com",
-        "date": "Mon, 28 Dec 2026 07:51:41 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/ac01da2/2147483647/strip/false/crop/2975x1673+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2F52%2Fa2cc3e1a4596bbcafa48503dc12b%2F2310940396.jpg"
+        "date": "Mon, 28 Dec 2026 17:51:49 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/fe8aece/2147483647/strip/false/crop/5616x3159+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F19%2F0d%2F46c5833b44ff87c38683fb37a31f%2F2026-12-27t190345z-1928857650-mt1usatoday30666708-rtrmadp-3-nfl-new-england-patriots-at-new-york-jets.jpg"
       },
       {
-        "title": "Jets RB Braelon Allen: We kept receipts from last year with Patriots",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-rb-braelon-allen-we-kept-receipts-from-last-year-with-patriots",
-        "summary": "The outcome of Sunday's game between the Jets and Patriots was already settled in the fourth quarter when the Jets lined up for a punt on fourth-and-1 from the 37-yard-line.",
+        "title": "Cowboys TE Luke Schoonmaker has high-ankle sprain",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-te-luke-schoonmaker-has-high-ankle-sprain",
+        "summary": "Cowboys tight end Luke Schoonmaker's season, and likely his career in Dallas, is finished.",
         "source": "nbcsports.com",
-        "date": "Mon, 28 Dec 2026 07:38:47 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/f65d382/2147483647/strip/false/crop/5606x3153+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Fb2%2Fca33aea74245b1708a4043c856a3%2F2310926247.jpg"
+        "date": "Mon, 28 Dec 2026 17:42:50 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/1efd1e1/2147483647/strip/false/crop/4946x2782+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F01%2F87%2Fa5f7d1ff40dd847021115883219f%2F2311945613.jpg"
       },
       {
-        "title": "Since missing a 70-yard attempt in Week 3, Cam Little has made 30 consecutive field goals",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/since-missing-a-70-yard-attempt-in-week-3-cam-little-has-made-30-consecutive-field-goals",
-        "summary": "In Week 3, Jaguars coach Liam Coen sent kicker Cam Little onto the field to attempt a 70-yard field goal.",
+        "title": "Browns file appeal with Ohio Supreme Court of order that blocks $600 million in stadium funding",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-file-appeal-with-ohio-supreme-court-of-order-that-blocks-600-million-in-stadium-funding",
+        "summary": "The Browns' lawyers spent a large chunk of the holiday weekend churning out billable hours.",
         "source": "nbcsports.com",
-        "date": "Mon, 28 Dec 2026 07:20:43 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/583ad58/2147483647/strip/false/crop/5873x3304+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff7%2F2b%2F319f5e464de7a64ec3d7144ae71f%2F2310955225.jpg"
+        "date": "Mon, 28 Dec 2026 17:20:00 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/cc35adf/2147483647/strip/false/crop/2000x1125+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3c%2F6e%2F478c2e694420a37142cee5c879dd%2F2026-05-01t013619z-1152801078-mt1usatoday28849567-rtrmadp-3-cleveland-browns-macho-fan-mugs-at-the-camera-during.jpg"
       },
       {
-        "title": "Kyle Shanahan defends decision not to try to score before halftime",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-defends-decision-not-to-try-to-score-before-halftime",
-        "summary": "With 1:25 remaining in the second quarter on Sunday, the 49ers' defense stopped the Chiefs' offense on a third down, and the Chiefs sent in the punt team.",
+        "title": "Malik Willis to have core muscle surgery, will miss the rest of the season",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-to-have-core-muscle-surgery-will-miss-the-rest-of-the-season",
+        "summary": "Dolphins quarterback Malik Willis has played his final snap of the 2026 season.",
         "source": "nbcsports.com",
-        "date": "Mon, 28 Dec 2026 06:44:48 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/df69332/2147483647/strip/false/crop/5408x3042+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4e%2Faa%2F525396b74de8be2d6efbc48e8db3%2F2311605991.jpg"
+        "date": "Mon, 28 Dec 2026 17:08:39 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/7c8d6c4/2147483647/strip/false/crop/3346x1882+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd5%2Ff3%2F979e7e784e0f9a90f0b38781d2c4%2F2312013283.jpg"
       },
       {
-        "title": "Jerry Jones: Fans who think I should get a big-name coach might have a great idea",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-fans-who-think-i-should-get-a-big-name-coach-might-have-a-great-idea",
-        "summary": "Jones didn't dismiss the possibility that he should go after a big-time head coach, the way he did when he hired Bill Parcells.",
+        "title": "Matt LaFleur: Would be \"kind of shocking to me\" if Zaire Franklin were suspended",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-would-be-kind-of-shocking-to-me-if-zaire-franklin-were-suspended",
+        "summary": "Packers head coach Matt LaFleur told reporters on Monday that he’s not expecting linebacker Zaire Franklin to be suspended after last Friday’s incident with Bears running back Kyle…",
         "source": "nbcsports.com",
-        "date": "Mon, 28 Dec 2026 05:01:54 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/04266d0/2147483647/strip/false/crop/4732x2662+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffd%2F01%2F0ed15e644514982d1c641a650ae7%2F2311940817.jpg"
+        "date": "Mon, 28 Dec 2026 16:56:20 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/3cdaeb6/2147483647/strip/false/crop/8202x4614+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa6%2F3c%2F320a9c7b48a8a68c4c78db37f6c8%2F2310745578.jpg"
       },
       {
-        "title": "Brian Schottenheimer says CeeDee Lamb has a concussion, Jerry Jones says he's \"fine\"",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-says-ceedee-lamb-has-a-concussion-jerry-jones-says-hes-fine",
-        "summary": "Lamb went down hard trying to catch a pass in the end zone late in Sunday night's loss.",
+        "title": "Carson Beck will start at QB for Cardinals in Week 17",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17",
+        "summary": "Carson Beck will remain the Cardinals' quarterback in Week 17.",
         "source": "nbcsports.com",
-        "date": "Mon, 28 Dec 2026 04:09:46 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/97395ba/2147483647/strip/false/crop/4709x2649+0+246/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fce%2F1c%2F4085ab704987a1a34c49b36bed55%2F2311962530.jpg"
+        "date": "Mon, 28 Dec 2026 16:54:33 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/f3bf60a/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F17%2Fbe%2F35f589a044e78a7063769ead93ff%2F2311952293.jpg"
       }
     ]
   }
