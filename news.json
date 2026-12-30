@@ -1,14 +1,22 @@
 {
-  "updated": "2026-12-30T08:41:44.593Z",
+  "updated": "2026-12-30T16:32:07.275Z",
   "feed": {
     "VR": [
       {
-        "title": "LumVR turns your Quest into a private cinema and lets you start a film from your phone without typing a URL in VR",
-        "url": "https://mixed-news.com/en/lumvr-quest-video-player-phone-home-server-cinemas/",
-        "summary": "If you’ve ever tried to peck out a long video address on a floating keyboard, you’ll appreciate one of the smaller features in LumVR.",
+        "title": "You can build a VR museum of family photos on Quest and give relatives a single code that works even as you add more",
+        "url": "https://mixed-news.com/en/curatorium-quest-family-photos-vr-museum-art-code-ai-guide/",
+        "summary": "A family photo album tends to leave out the best bit of looking at old pictures together.",
         "source": "mixed-news.com",
-        "date": "Wed, 30 Dec 2026 07:49:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/973337428_1883846657077738_4859240017302763732_n.webp"
+        "date": "Wed, 30 Dec 2026 12:46:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/908771253_2387382028760451_1264544676821667325_n.webp"
+      },
+      {
+        "title": "Steam Reveals the Most-played PC VR Games of 2026",
+        "url": "https://roadtovr.com/steam-most-played-vr-games-2026-sale-discounts/",
+        "summary": "As the year wraps up, Steam has again revealed its most-played games of the year.",
+        "source": "roadtovr.com",
+        "date": "Wed, 30 Dec 2026 11:02:52 +0000",
+        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/12/steamvr-goty.jpg?resize=1250%2C703&quality=89&ssl=1"
       },
       {
         "title": "EXD - Extra Dimensional Is Out Now On PlayStation VR2",
@@ -19,28 +27,20 @@
         "image": "https://storage.ghost.io/c/2a/2f/2a2f38f0-4b71-407a-9c7e-18a9e2541980/content/images/2026/12/exd-1-1.jpg"
       },
       {
+        "title": "“Real swings kill” in a new Quest sword game that makes you knock a boss’s own blade back at him",
+        "url": "https://mixed-news.com/en/photonkatana-quest-vr-sword-fighting-cyber-ronin/",
+        "summary": "Two luminous swords and a stream of targets heading straight for you might bring Beat Saber to mind.",
+        "source": "mixed-news.com",
+        "date": "Wed, 30 Dec 2026 11:03:00 +0000",
+        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/908850588_2214190422513533_200775217766841244_n.webp"
+      },
+      {
         "title": "30 VR Games We’re Looking Forward to in 2027",
         "url": "https://roadtovr.com/vr-games-releasing-2027-quest-steamvr-psvr-2/",
         "summary": "2027 is shaping up to be a pretty promising year for VR gaming, with loads of games to look forward to all throughout the year and beyond.",
         "source": "roadtovr.com",
         "date": "Mon, 28 Dec 2026 16:30:59 +0000",
         "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2026/11/quest-3s-lifestyle-20-edited-1.jpg?resize=1620%2C1080&quality=89&ssl=1"
-      },
-      {
-        "title": "Aces of Thunder fixes a bug that broke joystick controls after a restart, but you may have to bind them again",
-        "url": "https://mixed-news.com/en/aces-of-thunder-joystick-bindings-restart-thrustmaster-hotas/",
-        "summary": "If your joystick controls still don’t work after updating Aces of Thunder, there’s a good reason for that.",
-        "source": "mixed-news.com",
-        "date": "Wed, 30 Dec 2026 06:15:00 +0000",
-        "image": "https://mixed-news.com/en/wp-content/uploads/2026/12/ss_facddf7da300f6d8a7fe5e23f9b4e1167e13e840.1920x1080.jpg"
-      },
-      {
-        "title": "Bigscreen Now Selling SteamVR Base Stations for Consumers and Enterprise",
-        "url": "https://roadtovr.com/bigscreen-steamvr-base-stations-sales-begin/",
-        "summary": "Bigscreen is now selling HTC-manufactured SteamVR base stations, making it one of the largest retailers outside of HTC to do so.",
-        "source": "roadtovr.com",
-        "date": "Mon, 28 Dec 2026 11:13:03 +0000",
-        "image": "https://i0.wp.com/roadtovr.com/wp-content/uploads/2019/04/steamvr-tracking-base-station-2.0-2.jpg?resize=1779%2C1001&quality=89&ssl=1"
       },
       {
         "title": "10 VR Games We Always Come Back To",
@@ -53,12 +53,12 @@
     ],
     "AI": [
       {
-        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-        "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun…",
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
         "source": "theverge.com",
-        "date": "2026-12-29T17:44:41-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-30T09:28:47-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "2026 was the year that AI changed security forever",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
       },
       {
-        "title": "PlayStation has been training AI on your personal data for months",
-        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-        "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change…",
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
         "source": "theverge.com",
-        "date": "2026-12-29T08:57:14-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-30T08:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
       },
       {
-        "title": "Claude’s office suite is a logical step toward workplace slopification",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-        "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable…",
+        "title": "The year AI hacked it all",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+        "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run.",
         "source": "theverge.com",
-        "date": "2026-12-29T08:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-30T07:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "'He's as good as I've ever been around:' 5 ways Aaron Glenn has flipped the Jets' narrative",
-        "url": "https://www.espn.com/nfl/story/_/id/50913417/jets-turnaround-aaron-glenn-david-bailey",
-        "summary": "The Jets have gone 4-1 since Week 11, including a thumping of the Patriots, as Aaron Glenn's future in New York appears stronger.",
+        "title": "Facts vs. Feelings: Caleb Williams among seven players giving championship vibes",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50919810/facts-feelings-fantasy-advice-week-17",
+        "summary": "Liz Loza provides the facts to guide your feelings as you set the most important lineup of your season.",
         "source": "espn.com",
-        "date": "Wed, 30 Dec 2026 02:20:31 EST",
+        "date": "Wed, 30 Dec 2026 11:16:08 EST",
         "image": ""
       },
       {
-        "title": "NFL Network reporter retracts portion of George Pickens report",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-network-reporter-retracts-portion-of-george-pickens-report",
-        "summary": "The reasons for the first-drive benching of Cowboys receiver George Pickens in the Week 15 loss to the Rams became an unexpected topic of discussion, and controversy, on Tuesday.",
+        "title": "If Vikings and Packers win this week, NFC North has the best record of any division ever",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/if-vikings-and-packers-win-this-week-nfc-north-has-the-best-record-of-any-division-ever",
+        "summary": "The NFC North is two wins away from the best record for any division in NFL history.",
         "source": "nbcsports.com",
-        "date": "Tue, 29 Dec 2026 22:24:02 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/b0051f2/2147483647/strip/false/crop/3000x1688+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F01%2Fd2b450394765ab06653deb20493e%2F2311946660.jpg"
+        "date": "Wed, 30 Dec 2026 11:09:48 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/b7bd509/2147483647/strip/false/crop/4500x2531+0+234/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3c%2Ffe%2F4210f0324973a5db946e2e31d7da%2F2311276981.jpg"
       },
       {
-        "title": "Miami QB Mensah, a projected top-10 pick, weighing a 5th season vs. NFL draft",
+        "title": "Matchup rankings for Week 17: Burrow, Douglas in good spots, but what about Hubbard?",
+        "url": "https://www.espn.com/fantasy/football/story/_/id/50913977/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+        "summary": "The most and least favorable matchups in the NFL for this week's games at the four key fantasy positions.",
+        "source": "espn.com",
+        "date": "Wed, 30 Dec 2026 11:16:08 EST",
+        "image": ""
+      },
+      {
+        "title": "Micah Parsons explains his decision to not speak to reporters after loss to Bears",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-explains-his-decision-to-not-speak-to-reporters-after-loss-to-bears",
+        "summary": "After each of Green Bay's last two losses (to the Bills and the Bears), linebacker Micah Parsons chose not to speak to reporters.",
+        "source": "nbcsports.com",
+        "date": "Wed, 30 Dec 2026 10:37:19 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9e43fdb/2147483647/strip/false/crop/2649x1490+0+463/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2F29%2F7c81bd154170bc4ef7fee8f8b228%2F2310744090.jpg"
+      },
+      {
+        "title": "Miami QB Mensah, a projected top-10 pick, weighing fifth season vs. NFL draft",
         "url": "https://www.espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
         "summary": "Miami Hurricanes quarterback Darian Mensah said Tuesday he is still weighing whether to return to the Hurricanes for his fifth collegiate season or leave for the NFL.",
         "source": "espn.com",
-        "date": "Wed, 30 Dec 2026 00:44:03 EST",
+        "date": "Wed, 30 Dec 2026 11:04:00 EST",
         "image": ""
       },
       {
-        "title": "Stefon Diggs, Treylon Burks listed as non-participants Tuesday",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-treylon-burks-listed-as-non-participants-tuesday",
-        "summary": "The Commanders did not practice Tuesday, but they were required to release an estimated injury report ahead of Saturday's game against the Jaguars.",
+        "title": "Dolphins sign Tyrique Stevenson to 53-man roster",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-tyrique-stevenson-to-53-man-roster",
+        "summary": "Tyrique Stevenson appears to be heading toward making his Dolphins debut.",
         "source": "nbcsports.com",
-        "date": "Tue, 29 Dec 2026 21:31:07 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/9098bea/2147483647/strip/false/crop/8256x4644+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F7b%2Fe0%2Fb387a24541f28e72fe9f6bd8808e%2F2311191935.jpg"
-      },
-      {
-        "title": "Trevor Lawrence is not on the Jaguars' injury report",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-is-not-on-the-jaguars-injury-report",
-        "summary": "Trevor Lawrence is not on the Jaguars' first injury report of the week.",
-        "source": "nbcsports.com",
-        "date": "Tue, 29 Dec 2026 21:07:43 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/2b12e15/2147483647/strip/false/crop/4722x2656+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe9%2F6c%2F350a9d7c43a8be199c9e58db7a55%2F2026-12-28t033644z-1757854950-mt1usatoday30670691-rtrmadp-3-nfl-jacksonville-jaguars-at-dallas-cowboys.jpg"
-      },
-      {
-        "title": "Goodell applauds Fins, Bolts playing to win despite No. 1 pick closer with loss",
-        "url": "https://www.espn.com/nfl/story/_/id/50913905/goodell-applauds-dolphins-chargers-trying-win-game",
-        "summary": "NFL commissioner Roger Goodell wrote in a memo that \"Week 16 was one of the proudest moments\" of the season for him because of the intensity of the competition.",
-        "source": "espn.com",
-        "date": "Tue, 29 Dec 2026 18:18:16 EST",
-        "image": ""
+        "date": "Wed, 30 Dec 2026 10:18:40 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/3456fef/2147483647/strip/false/crop/5608x3155+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9d%2F51%2F5d70744e43cc87f914ccfcd72129%2F2301571987.jpg"
       }
     ]
   }
