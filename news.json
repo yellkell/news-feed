@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:04:51.533Z",
+  "updated": "2026-12-31T17:52:04.522Z",
   "feed": {
     "VR": [
       {
@@ -53,12 +53,12 @@
     ],
     "AI": [
       {
-        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-        "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+        "title": "2026’s biggest power play",
+        "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+        "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
         "source": "theverge.com",
-        "date": "2026-12-30T09:28:47-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-31T07:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "2026 was the year that AI changed security forever",
@@ -69,12 +69,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg"
       },
       {
-        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-        "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
+        "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+        "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+        "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
         "source": "theverge.com",
-        "date": "2026-12-30T08:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-30T09:28:47-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -85,12 +85,12 @@
         "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg"
       },
       {
-        "title": "The year AI hacked it all",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-        "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run.",
+        "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
         "source": "theverge.com",
-        "date": "2026-12-30T07:00:00-05:00",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        "date": "2026-12-30T08:00:00-05:00",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
       },
       {
         "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
@@ -103,52 +103,52 @@
     ],
     "NFL": [
       {
-        "title": "Chuba Hubbard a Pro Bowl snub, Panthers have no selections despite winning NFC South",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-a-pro-bowl-snub-panthers-have-no-selections-despite-winning-nfc-south",
-        "summary": "Panthers QB Bryce Young and WR Tetairoa McMillan were also among the snubs.",
-        "source": "nbcsports.com",
-        "date": "Thu, 31 Dec 2026 04:06:40 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/d3d473b/2147483647/strip/false/crop/5863x3298+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F23%2F42%2F9a3d75294993ab4617571a0cb72c%2F2311916454.jpg"
+        "title": "49ers lead NFL with 10 Pro Bowl picks; Panthers among seven teams shut out",
+        "url": "https://www.espn.com/nfl/story/_/id/50925986/49ers-lead-nfl-10-pro-bowl-picks-bengals-land-seven",
+        "summary": "Nine of the 49ers' NFL-high 10 Pro Bowl selections were named NFC starters, while seven teams didn't have a player make the rosters, including the Panthers and Patriots.",
+        "source": "espn.com",
+        "date": "Thu, 31 Dec 2026 12:46:13 EST",
+        "image": ""
       },
       {
-        "title": "Pro Bowl rosters announced: 49ers lead with 10 players",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pro-bowl-rosters-announced-49ers-lead-with-10-players",
-        "summary": "Jaguars CB Travis Hunter, Jets OLB David Bailey and Bears QB Caleb Williams are among the first-time Pro Bowlers.",
+        "title": "Falcons plan to release James Pearce",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-plan-to-release-james-pearce",
+        "summary": "Pearce was a 2025 first-round pick, but is already out in Atlanta.",
         "source": "nbcsports.com",
-        "date": "Wed, 30 Dec 2026 22:38:21 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/8c87f15/2147483647/strip/false/crop/4098x2305+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fb1%2F79662126425c96c6137e5ceb4be1%2F2309737658.jpg"
+        "date": "Thu, 31 Dec 2026 12:43:46 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/e066637/2147483647/strip/false/crop/5638x3171+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2Fcb%2Fb934ebd0492990cc6c6900cc14a2%2F2309403348.jpg"
       },
       {
-        "title": "John Harbaugh: \"Complete BS\" to say Cam Skattebo was benched after sideline incident",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-complete-bs-to-say-cam-skattebo-was-benched-after-sideline-incident",
-        "summary": "Giants coach John Harbaugh continues to deny any connection between a Monday night sideline conversation with running back Cam Skattebo and Skattebo's limited usage over the…",
+        "title": "Drew Allar: I've got to be accurate and on time, that's the biggest thing",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/drew-allar-ive-got-to-be-accurate-and-on-time-thats-the-biggest-thing",
+        "summary": "After making his debut late in last week’s loss to the Panthers, Steelers rookie quarterback Drew Allar will make his first start when the club plays the Titans on Sunday.",
         "source": "nbcsports.com",
-        "date": "Wed, 30 Dec 2026 22:11:52 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/75ba7b5/2147483647/strip/false/crop/6192x3483+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffa%2Fd3%2F7a57231a499f999cc9dd4c5c6b49%2F2026-12-29t042446z-1163215973-mt1usatoday30675724-rtrmadp-3-nfl-new-york-giants-at-detroit-lions.jpg"
+        "date": "Thu, 31 Dec 2026 12:32:10 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/00a560d/2147483647/strip/false/crop/4843x2724+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F28%2Fb0%2F13890c954c06b5d5aefa88d13a30%2F2307188901.jpg"
       },
       {
-        "title": "Geno Smith on Milton Williams' low hit: There's no place in the game for that",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-on-milton-williams-low-hit-theres-no-place-in-the-game-for-that",
-        "summary": "Patriots defensive tackle Milton Williams insists he isn't a dirty player.",
-        "source": "nbcsports.com",
-        "date": "Wed, 30 Dec 2026 21:47:41 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/f0755a7/2147483647/strip/false/crop/6000x3375+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F46%2F72%2F1d946dbc42c79baba3a2848d0d00%2F2311415695.jpg"
+        "title": "The 2027 Pro Bowl rosters: Which players made it, and which teams were best represented?",
+        "url": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players",
+        "summary": "One team had 10 selections while 7 didn't have any. Here are the picks, including one rookie, and one \"did you know\" nugget for each team.",
+        "source": "espn.com",
+        "date": "Thu, 31 Dec 2026 11:54:08 EST",
+        "image": ""
       },
       {
-        "title": "Packers-Bears averaged 30.3 million in early Christmas window",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-bears-averaged-30-3-million-in-early-christmas-window",
-        "summary": "The first game on Christmas Day didn't do as well as the second one.",
-        "source": "nbcsports.com",
-        "date": "Wed, 30 Dec 2026 21:22:57 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/dbb9e6c/2147483647/strip/false/crop/6584x3704+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F09%2F34cb6d154c0e989b891e176bf230%2F2311362251.jpg"
+        "title": "Did Dak get robbed? Let's pick the 16 biggest Pro Bowl snubs for the AFC and NFC rosters",
+        "url": "https://www.espn.com/nfl/story/_/id/50915524/2027-nfl-pro-bowl-roster-snubs-misses-prescott-styles-hubbard",
+        "summary": "Should Dak be a Pro Bowler? Do Styles, Shakir and Hubbard have cases? We picked all-star snubs.",
+        "source": "espn.com",
+        "date": "Thu, 31 Dec 2026 11:54:08 EST",
+        "image": ""
       },
       {
-        "title": "George Pickens fine gets the attention of Micah Parsons",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-fine-gets-the-attention-of-micah-parsons",
-        "summary": "Parsons relents in his reasoning for not talking to reporters.",
+        "title": "49ers-Chiefs racked up 34.165 million viewers for CBS",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-chiefs-racked-up-34-165-million-viewers-for-cbs",
+        "summary": "On the fourth day of football, more than 34 million showed up at the same time to watch a rematch of two recent Super Bowls.",
         "source": "nbcsports.com",
-        "date": "Wed, 30 Dec 2026 21:07:31 -0500",
-        "image": "https://nbcsports.brightspotcdn.com/dims4/default/a863088/2147483647/strip/false/crop/5603x3152+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fc6%2Fad3affde450bbaa4a2704712436b%2F2311361964.jpg"
+        "date": "Thu, 31 Dec 2026 11:22:05 -0500",
+        "image": "https://nbcsports.brightspotcdn.com/dims4/default/4076d3a/2147483647/strip/false/crop/4811x2706+0+0/resize/1920x1080!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F92%2Fea%2Ffbbddba44fe0ae2876429b28d9f4%2F2312062060.jpg"
       }
     ]
   }
